@@ -1,0 +1,3 @@
+subset,model,lenient,strict,diff_lenient_minus_strict
+40,gemma,38.1,33.3,4.8
+40,qwen,64.3,54.1,10.2
