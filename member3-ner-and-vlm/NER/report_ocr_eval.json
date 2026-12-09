@@ -1,0 +1,32 @@
+{
+  "easyocr": {
+    "micro_f1": 0.1169,
+    "sec_per_invoice": 0.0195,
+    "per_label": {
+      "INVOICE_NUMBER": 0.3,
+      "INVOICE_DATE": 0,
+      "SELLER_NAME": 0,
+      "BUYER_NAME": 0.0526,
+      "PRODUCT_NAME": 0.1454,
+      "QUANTITY": 0.1314,
+      "UNIT_PRICE": 0.1044,
+      "TAX": 0.1538,
+      "TOTAL_AMOUNT": 0
+    }
+  },
+  "tesseract": {
+    "micro_f1": 0.1557,
+    "sec_per_invoice": 0.3251,
+    "per_label": {
+      "INVOICE_NUMBER": 0.4615,
+      "INVOICE_DATE": 0.1111,
+      "SELLER_NAME": 0.0317,
+      "BUYER_NAME": 0.1446,
+      "PRODUCT_NAME": 0.0997,
+      "QUANTITY": 0.1873,
+      "UNIT_PRICE": 0.2143,
+      "TAX": 0.2857,
+      "TOTAL_AMOUNT": 0.087
+    }
+  }
+}

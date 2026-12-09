@@ -1,0 +1,1500 @@
+[
+  {
+    "sample_id": "AE_03000526",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "لرد رما"
+      ],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "AfNAAMA9",
+        "اار رررا",
+        "اسطله ورال",
+        "ا٧",
+        "ارا",
+        "در ا لاملرا",
+        "ل الفية",
+        "مؤسسة",
+        "لممم"
+      ],
+      "QUANTITY": [
+        "اس",
+        "ا",
+        "١",
+        "١٥",
+        "١",
+        "١",
+        "١٠"
+      ],
+      "UNIT_PRICE": [
+        "٧٠١",
+        "٥٦",
+        "٧",
+        "0١٧",
+        "٠",
+        "0٧",
+        "٠١٢"
+      ],
+      "TAX": [
+        "١7١"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "AE_03000832",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        ".",
+        "م",
+        "شركة النخبة التجارية دة",
+        "مجموعة النور للتقنية"
+      ],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "حبر طابعة",
+        "A4 رزمة ورق",
+        "لتر حبر طابعة",
+        "كرسي مكتب",
+        "ملاحظات",
+        "ب حامل",
+        "لتر USB-C كابل",
+        "استضافة موقع )",
+        "دفتر لابتو"
+      ],
+      "QUANTITY": [
+        "٣",
+        "2",
+        "٤",
+        "3",
+        "٢٨",
+        "6",
+        "٤",
+        "سنة",
+        "8"
+      ],
+      "UNIT_PRICE": [
+        "٢٣",
+        "٦٦٥٧١",
+        "٣٢٣",
+        "٤٠٦٦٥",
+        "٧,٨٩٦",
+        "5",
+        "٠",
+        "١٢٢",
+        "٥٠,٨٥٨",
+        "٢,٥٤٢",
+        "٤٧",
+        ",",
+        "٥٨"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "AE_03001649",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-51314"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "شركة الإتقان للتقنية"
+      ],
+      "BUYER_NAME": [
+        "شركة الرياض التجارية المحدودة ذ م.م"
+      ],
+      "PRODUCT_NAME": [
+        "HDMI محول 30.24",
+        "عقد صيانة",
+        "حدة",
+        "د لتر",
+        "البائع",
+        "كرسي دهان عي"
+      ],
+      "QUANTITY": [
+        "4",
+        "3",
+        "3",
+        "3"
+      ],
+      "UNIT_PRICE": [
+        "دلو",
+        "5,533.12"
+      ],
+      "TAX": [
+        "5,809.78"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "AE_03001906",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "فتورة قر ذرغ نببة ثرة",
+        "حرت لحرء نعرآلحرة",
+        "نردة لدمة لتاذرم ؟ ت > 3د3ذا3 لرق لصرحت لدغ لحرمى كاما3د9",
+        "آبل3د",
+        "م ~ - [ ١ # -",
+        "قبون ن",
+        "ملقن",
+        "حء تر ة",
+        "~",
+        "ذنا_ تحز = ت ممنى 17591_-7 لصرع لرعي SIAMP",
+        "لإجنى خى نركة قد",
+        "دخ"
+      ],
+      "QUANTITY": [
+        "3ذ191",
+        "3:ذ13",
+        "1",
+        "37",
+        "1",
+        "5"
+      ],
+      "UNIT_PRICE": [
+        "17-41:_",
+        "73",
+        "11931",
+        "943آ",
+        "76315"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "AE_03002321",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "دة ة",
+        "شركة"
+      ],
+      "BUYER_NAME": [
+        "شركة",
+        "النخبة للخدمات للتجار"
+      ],
+      "PRODUCT_NAME": [
+        "حبر طابعة",
+        "USB-C كابل",
+        "تير تخزين سحابي",
+        "استضافة موقع ) سنة",
+        "ة حبوب قهو",
+        "مكتب"
+      ],
+      "QUANTITY": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "UNIT_PRICE": [
+        "1,811.16"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "AE_03002502",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV.9540"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "المحدردة"
+      ],
+      "BUYER_NAME": [
+        "مجموعة مجموعة الإئقان التجارية"
+      ],
+      "PRODUCT_NAME": [
+        "مياه معدنية ٢٤ حبة",
+        "ا",
+        "( حديد بر",
+        "خدىة استشازية",
+        "دلو دمان ٥ لقر ذ",
+        "HDMI محول"
+      ],
+      "QUANTITY": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "UNIT_PRICE": [
+        "381.42",
+        "1,271.04"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "AE_03004263",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [
+        "١٧"
+      ],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "نرمه",
+        "[ ا ما ا0 مه ."
+      ],
+      "QUANTITY": [],
+      "UNIT_PRICE": [],
+      "TAX": [
+        "١٠٥٨,٧٨7"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "EG_03000072",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "لىددودد"
+      ],
+      "BUYER_NAME": [
+        "شركة للىدولات"
+      ],
+      "PRODUCT_NAME": [
+        "السحل",
+        "/",
+        ") ٠٠ا",
+        "نركة المدر مر تارىح اعى"
+      ],
+      "QUANTITY": [
+        "1NV"
+      ],
+      "UNIT_PRICE": [
+        "3.549.80",
+        "6.554.51"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "EG_03000418",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "و١ »",
+        "ام /",
+        "ايا",
+        "الدراء",
+        "السسموا",
+        "المان",
+        "/ ١",
+        "٨ \"",
+        "٧سا ،",
+        "خاوه » يا « « ٠ا اداء",
+        "و٠ا ٠اء مكار",
+        "١١M٠ول",
+        "«",
+        "\" «",
+        "'",
+        "ا ، ٠ در لامال ' ' /",
+        "،",
+        "٦",
+        "اماى",
+        "فاتور",
+        "»",
+        "حدم"
+      ],
+      "QUANTITY": [
+        "١",
+        "٨",
+        "11/10/06",
+        "١",
+        "١",
+        "١5",
+        "٢٥",
+        "0",
+        "١",
+        "١",
+        "١",
+        "١",
+        "١",
+        "١",
+        "١",
+        "0",
+        "1",
+        "8",
+        "١",
+        "20"
+      ],
+      "UNIT_PRICE": [
+        "١N١",
+        "٧0",
+        "0181/5",
+        "١٨٦٦٠٢",
+        "٦١",
+        "١",
+        "١",
+        "١١",
+        "٧0",
+        "٥٦",
+        "٠",
+        "١",
+        "١",
+        "٧",
+        "١",
+        "٧0",
+        "05,91",
+        "١9",
+        "08",
+        "٦00",
+        "٨7"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "EG_03002397",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV"
+      ],
+      "INVOICE_DATE": [
+        "١٨/٨٢٠٢٣"
+      ],
+      "SELLER_NAME": [
+        "ة ة للتجارذ مجمو عة",
+        "البائع"
+      ],
+      "BUYER_NAME": [
+        "للتقندة",
+        "شركة يبي",
+        "للتجار النور الخليج"
+      ],
+      "PRODUCT_NAME": [
+        "١٢",
+        "USB-C كابل",
+        "HDMI محول",
+        "ية خدمة",
+        "احدة",
+        "حدة"
+      ],
+      "QUANTITY": [
+        "٥٠٢",
+        "٥٩٥",
+        "3"
+      ],
+      "UNIT_PRICE": [
+        "٨٥"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "EG_03002456",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "ة للتجار",
+        "شركة يبي"
+      ],
+      "BUYER_NAME": [
+        "شركة الفجر ذ م.م"
+      ],
+      "PRODUCT_NAME": [
+        "حبوب قهو",
+        "فأرة لاسلكية",
+        "يبة"
+      ],
+      "QUANTITY": [
+        "٨",
+        "١٩"
+      ],
+      "UNIT_PRICE": [
+        "٦٤٤",
+        "٠٣٤"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "EG_03002810",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "ر4",
+        "قدع",
+        "نجبة لنترية - رتمدت ردة نرز سدرة لحرة",
+        "دن لعر",
+        "E675",
+        "س",
+        "( ٠ نذ5ن",
+        "بة",
+        "ترعي",
+        "3ج.م االإجمني ترح بت ا احي"
+      ],
+      "QUANTITY": [
+        "7",
+        "7",
+        "5"
+      ],
+      "UNIT_PRICE": [
+        "55575",
+        "517",
+        "3817",
+        "413",
+        "39.31191",
+        "1-17255"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "EG_03003091",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "مؤسسة مؤسسة الواحة للمقاولات"
+      ],
+      "PRODUCT_NAME": [
+        "HDMI محول",
+        "موقع ) سنة ب حامل"
+      ],
+      "QUANTITY": [
+        "1",
+        "3"
+      ],
+      "UNIT_PRICE": [
+        "٤",
+        "٩٩٦",
+        "١٧,١٣٩"
+      ],
+      "TAX": [
+        "٩",
+        "٥٣٩"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "EG_03003835",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "مؤسسة الواحة التجارية ببى"
+      ],
+      "PRODUCT_NAME": [
+        "A4 رزمة",
+        "HDMI محول",
+        "مرسمة",
+        "ذمم"
+      ],
+      "QUANTITY": [],
+      "UNIT_PRICE": [
+        "10.341.45",
+        "15.263.71"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "GENERIC_EN_03000075",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-63957"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "Gulf Group Nour Solutions"
+      ],
+      "PRODUCT_NAME": [
+        "Keyboard",
+        "Laptop Stand",
+        "Office Chair",
+        "Web Hosting ( 1 yr )"
+      ],
+      "QUANTITY": [
+        "17"
+      ],
+      "UNIT_PRICE": [
+        "12",
+        "365.86",
+        "167.73",
+        "15",
+        "434.94",
+        "6",
+        "22.76",
+        "649.67",
+        "64.97"
+      ],
+      "TAX": [
+        "2,868.90"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "GENERIC_EN_03000911",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-13901"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "Summit Trading Zenith Contracting"
+      ],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "Cloud Storage 1 TB"
+      ],
+      "QUANTITY": [
+        "12"
+      ],
+      "UNIT_PRICE": [
+        "401.62"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "GENERIC_EN_03002504",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-68273"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "Oasis Services Vertex Trading Inc ."
+      ],
+      "PRODUCT_NAME": [
+        "Wireless Mouse",
+        "A4 Paper Ream",
+        "Mechanical Keyboard",
+        "LED Monitor 24 \"",
+        "Wireless Mouse",
+        "Mechanical Keyboard",
+        "Mechanical Keyboard"
+      ],
+      "QUANTITY": [
+        "10"
+      ],
+      "UNIT_PRICE": [
+        "352.74",
+        "154.06",
+        "16",
+        "360.57",
+        "9",
+        "159.44",
+        "8",
+        "226.75",
+        "17",
+        "778.26",
+        "13",
+        "760.74"
+      ],
+      "TAX": [
+        "6,972.05"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "GENERIC_EN_03002994",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-14403"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "Summit Trading Ltd Apex Contracting Ltd"
+      ],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "Coffee Beans Ikg",
+        "Web Hosting ( 1 yr )",
+        "Printer Toner",
+        "Cloud Storage",
+        "Beans Ikg",
+        "USB-C Cable",
+        "Paint Bucket"
+      ],
+      "QUANTITY": [
+        "1TB",
+        "5L"
+      ],
+      "UNIT_PRICE": [
+        "4,824.67",
+        "2,296.87",
+        "5,281.26",
+        "3,661.30",
+        "1,639.44",
+        "3.916.58",
+        "196.56",
+        "26,473.04"
+      ],
+      "TAX": [
+        "29,120.34"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "GENERIC_EN_03003148",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-27127"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "Riyadh Riyadh Contracting LLC"
+      ],
+      "PRODUCT_NAME": [
+        "Coffee Beans Ikg",
+        "Storage 1TB"
+      ],
+      "QUANTITY": [],
+      "UNIT_PRICE": [],
+      "TAX": [
+        "610.96"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "GENERIC_EN_03003617",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-71737"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "Technologies"
+      ],
+      "BUYER_NAME": [
+        "Supplier Technologies Ltd"
+      ],
+      "PRODUCT_NAME": [
+        "HDMI Adapter"
+      ],
+      "QUANTITY": [],
+      "UNIT_PRICE": [],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "GENERIC_EN_03003805",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-99O71"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "Nour Industries LLC Riyadh Group Co ."
+      ],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "lotal Coffee Beans Ikg",
+        "A4 Paper Ream",
+        "Consulting Service",
+        "Wireless Mouse",
+        "USB-C Cable",
+        "Mineral Water 24x",
+        "Printer Toner"
+      ],
+      "QUANTITY": [
+        "20",
+        "19",
+        "18",
+        "8",
+        "7"
+      ],
+      "UNIT_PRICE": [
+        "597.44",
+        "637.95",
+        "539.08",
+        "189.49",
+        "54.30",
+        "19",
+        "362.18",
+        "13",
+        "126.66"
+      ],
+      "TAX": [
+        "2,175.77"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "GENERIC_EN_03004304",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-56228"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "Apex Apex Contracting Ltd"
+      ],
+      "PRODUCT_NAME": [
+        "Tolal A4 Paper Ream"
+      ],
+      "QUANTITY": [
+        "9"
+      ],
+      "UNIT_PRICE": [],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "IR_STYLE_03000176",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "مؤسسة النخبة للصداعة"
+      ],
+      "PRODUCT_NAME": [
+        "حديد )",
+        "( بر",
+        "USB-C كال مباد منبة ٢٤ حبة",
+        "الفيمة",
+        "ربإل",
+        "مدسة الصر اعى ذبعة"
+      ],
+      "QUANTITY": [
+        "٠",
+        "٠ا",
+        "٢",
+        "٢١"
+      ],
+      "UNIT_PRICE": [
+        "٣١٩",
+        "١٩٣",
+        "٢٣"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "IR_STYLE_03000600",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "مجموعة سرمة"
+      ],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "اذل طملة",
+        "نمند 0550",
+        "٠ن١",
+        "0S٥ C د4ا لم",
+        "اذسلى نل لمرية"
+      ],
+      "QUANTITY": [
+        "-",
+        "٢"
+      ],
+      "UNIT_PRICE": [
+        "٧٢٤٢٢٧٧٤٠٨",
+        "٤٥٠",
+        "٠٢٥",
+        "٠٧٥"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "IR_STYLE_03000682",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-رقم"
+      ],
+      "INVOICE_DATE": [
+        "٢٠٢٦"
+      ],
+      "SELLER_NAME": [
+        "الإتقان للصناعة ذمم دة شركة",
+        "شركة المشتري البائع"
+      ],
+      "BUYER_NAME": [
+        "الواحة للتقنية"
+      ],
+      "PRODUCT_NAME": [
+        "مياه معدنية ٢٤ حبة ربال",
+        "المجمو"
+      ],
+      "QUANTITY": [],
+      "UNIT_PRICE": [
+        "٠,٨٧٧",
+        "١,٨٥٦"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "IR_STYLE_03000769",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INVرقم"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "شركة النخبة للتقنية ة ذ م . م",
+        "الإتفان للتجارة"
+      ],
+      "PRODUCT_NAME": [
+        "خدمة استثارية",
+        "شر"
+      ],
+      "QUANTITY": [],
+      "UNIT_PRICE": [
+        "٨٦",
+        "٩٢٠"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "IR_STYLE_03001919",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "مجموعة",
+        "مجموعة الرياض للتجارة مجموعة الرياض للمقاولات"
+      ],
+      "PRODUCT_NAME": [
+        "المنتع النئة",
+        "تبرا تغزين",
+        "حبر طبعة",
+        "STAMP",
+        "دلر دمان ٥ لتر",
+        "طلعة USB-C كابل",
+        "معدنبة",
+        "ناشة LED ٢٤ بوصة"
+      ],
+      "QUANTITY": [
+        "٨٥",
+        "٧٠",
+        "٢",
+        "٦٩٥",
+        "١٢٠"
+      ],
+      "UNIT_PRICE": [
+        "٧٤٢",
+        "٢٢",
+        "٤٣",
+        "٢٩",
+        "٢٤",
+        "٨٢",
+        "٠٨٨",
+        "٠"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "IR_STYLE_03002032",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-٣٥٥٥٧"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "مؤسسة الرواد التجارية المحدودة",
+        "مؤسسة الرياض العالمية"
+      ],
+      "PRODUCT_NAME": [
+        "٠٥ مكتب",
+        "حامل",
+        "A4 رزمة ورق",
+        "ربإل يبة"
+      ],
+      "QUANTITY": [
+        "2",
+        "3",
+        "4"
+      ],
+      "UNIT_PRICE": [
+        "٢٢٩",
+        "٥٠٢٣٤",
+        "٧,٨٧٩",
+        "٦٥٣",
+        "١,٦٠٩,١٨",
+        "٣٥٠"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "IR_STYLE_03002329",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-رقم"
+      ],
+      "INVOICE_DATE": [
+        "النور"
+      ],
+      "SELLER_NAME": [
+        ". م"
+      ],
+      "BUYER_NAME": [
+        "للخدمات",
+        "شركة شركة الرواد للمقاولات"
+      ],
+      "PRODUCT_NAME": [
+        "استضافة موقع )",
+        "ربإل",
+        "ربال يبة",
+        "ذ"
+      ],
+      "QUANTITY": [
+        "إجمالي",
+        "٢٩"
+      ],
+      "UNIT_PRICE": [
+        "٩٠,٥٩",
+        "٣٧",
+        "٣"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "IR_STYLE_03003084",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "مؤسسة مؤسسة ذمم التاريخ"
+      ],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "ملاحظات",
+        "خدمة استشارية",
+        "HDMI محول",
+        "حبوب قهوة",
+        "USB-C كابل",
+        "دفتر ملاحطات",
+        "LED شاشة",
+        "ربإل",
+        "كجم برمة"
+      ],
+      "QUANTITY": [
+        "1",
+        "4",
+        "5",
+        "5",
+        "7",
+        "٢٠"
+      ],
+      "UNIT_PRICE": [
+        "2",
+        "3",
+        "٣٢",
+        "٩",
+        "٥٧٥",
+        "٢٥٧٥",
+        "٠",
+        "٦٣"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "IR_STYLE_03003135",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "اسدركة",
+        "اللسخى الطعء",
+        "ارس ال",
+        "ااطا",
+        "قرا الهار",
+        "رر",
+        "مخسر ثاا الراعرا اتذرا",
+        "طاا",
+        "اااس جى",
+        "الورام الا الدمرا الدوال ا",
+        "اا ملا قر ارا رط ابماء",
+        "٠ؤا اسا",
+        "ضاسرا ااا را",
+        "از الطازاو",
+        "ادات الطال",
+        "لاإ الار اا ررال الممع الهسئحل",
+        "ادم عارا غداارا الحعم"
+      ],
+      "QUANTITY": [
+        "١",
+        "را",
+        "٧",
+        "١٨",
+        "٩",
+        "٤م"
+      ],
+      "UNIT_PRICE": [
+        "١",
+        "٧",
+        "٦٦٥",
+        "١",
+        "١",
+        "١٦١٧٧٦",
+        "١٧",
+        "٦٨",
+        "٠",
+        "٦",
+        "٨٢٨٢",
+        "٦",
+        "٦٠",
+        "٨",
+        "٧١",
+        "١",
+        "٦",
+        "٨٢"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "IR_STYLE_03003915",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-٢٠١١٦"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "ة ذم . م للتجارذ مجمو"
+      ],
+      "BUYER_NAME": [
+        "مجموعة"
+      ],
+      "PRODUCT_NAME": [
+        "USB-C كابل",
+        "٢٤ حبة مياه",
+        "ميكانيكية لوحة",
+        "حىة مياه",
+        "حبر طابعة",
+        "دفتر ملاحظات",
+        "LED شاشة",
+        "معدنية مفاتيح معدنية بوصة"
+      ],
+      "QUANTITY": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "UNIT_PRICE": [
+        "٧٨٧٦",
+        "٣٠٦٠٢",
+        "٧٠٣٢٨",
+        "١,٩٨١",
+        "٦,١٠٨"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "SA_03000468",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "للصناعة"
+      ],
+      "BUYER_NAME": [
+        "مجموعة السلام",
+        "للتجارة المحدودة",
+        "النخبة العالمية"
+      ],
+      "PRODUCT_NAME": [
+        "حبوب قهوة",
+        "خدمة استشارية",
+        "حبوب قهو",
+        "لابتوب",
+        "حبر طابعة VOID"
+      ],
+      "QUANTITY": [
+        "١١"
+      ],
+      "UNIT_PRICE": [
+        "٧٧",
+        "٢",
+        "٦٤",
+        "٧٠٥٤٩٠٩٦",
+        "٤٢٢٩٨"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "SA_03001110",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [
+        "٢",
+        "٢٣"
+      ],
+      "SELLER_NAME": [
+        "ة المحدودة",
+        "مؤسسة الإتقان للمقاولات دة ة",
+        "مجموعة الرياض للتجار"
+      ],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "USB-C كابل",
+        "شاشة LED ٢٤",
+        "رزمة",
+        "لابتوب",
+        "رزمة ورق"
+      ],
+      "QUANTITY": [
+        "١١"
+      ],
+      "UNIT_PRICE": [
+        "٩٨",
+        "٥٣٤",
+        "٤١",
+        "٦٤٤",
+        "ورق",
+        "٣٧٨",
+        "٥",
+        "٧٤",
+        "٥٧٩",
+        "٩٥٦",
+        "٥١"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "SA_03001141",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "دة ة العالمية مجمو عة"
+      ],
+      "BUYER_NAME": [
+        "مجموعة",
+        "الخليج"
+      ],
+      "PRODUCT_NAME": [
+        "تخزين سحابى",
+        "تخزين",
+        "حبوب قهوة",
+        "ميكانيكية لوحة",
+        "س",
+        "سحابى",
+        "مفاتيح"
+      ],
+      "QUANTITY": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "٢"
+      ],
+      "UNIT_PRICE": [
+        "٣٥٢",
+        "٦١٧",
+        "٩"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "SA_03001323",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV"
+      ],
+      "INVOICE_DATE": [
+        "٢٠٢٤"
+      ],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "مؤسسة الأمل للخدمات للتجارة المحدودة العالمية ذم ."
+      ],
+      "PRODUCT_NAME": [
+        "LED شاشة",
+        "ضريبة"
+      ],
+      "QUANTITY": [
+        "٧",
+        "١"
+      ],
+      "UNIT_PRICE": [
+        "١٣"
+      ],
+      "TAX": [
+        "٦٩"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "SA_03002470",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "مجمو رتم انفتورةً",
+        "مؤسة لسذء لتفامات برعه الادن لمدعه نزن",
+        "VOID نر قم اللىدة",
+        "دد",
+        "غلذ",
+        "لاسلعبة",
+        "بلر ددن د لئر",
+        "٣ رزمت ررق",
+        "ذ١٧ نزددى دلر",
+        "ىدى '",
+        "الامملى نز",
+        "ية",
+        "تممكم",
+        "مدنه لحصم لصر"
+      ],
+      "QUANTITY": [
+        "اليان",
+        "٠",
+        "٢١",
+        "٦٢",
+        "+",
+        "4",
+        "٥",
+        "٣١",
+        "٢٠",
+        "٢٧"
+      ],
+      "UNIT_PRICE": [
+        "٢٠٨٧٧",
+        "١٢٢٩٠٠",
+        "٧٦٦",
+        "٤٥",
+        "٣٠",
+        "٦١٦",
+        "٩٢",
+        "١٢٦٦",
+        "٦٦١",
+        "٠٢",
+        "٧١",
+        "١٠٢٧٦",
+        "٤٠٦٥٢",
+        "٠٠٠"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "SA_03002521",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV48403"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "ثركة الأمل للسذاولات السحدودة سركة الأمل التجارية",
+        "شركة البانع الأببان"
+      ],
+      "BUYER_NAME": [],
+      "PRODUCT_NAME": [
+        "حبوب قبوة RECEIVED",
+        "مباه معدنبة ٢٤",
+        "٢٤ LED ساسة",
+        "سباه معدفبة ٢٤",
+        "طابعة",
+        "ضرية الفيمة",
+        "كجم بذصة الصافى"
+      ],
+      "QUANTITY": [],
+      "UNIT_PRICE": [
+        "4.296.06",
+        "12.927.03",
+        "4.127.41",
+        "2.983.36",
+        "25,478.01",
+        "33.91"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "SA_03002912",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [],
+      "BUYER_NAME": [
+        "مجموعة الأمل للخدمات ذ مجموعة السلام للخدمات"
+      ],
+      "PRODUCT_NAME": [
+        "لوحة",
+        "فأرة لاسلكية",
+        "لاسلكية",
+        "حية مياه",
+        "براغي حديد )",
+        "(",
+        "مفاتيح",
+        "دفتر معاندة لابتوب"
+      ],
+      "QUANTITY": [
+        "١٠٠",
+        "١٦",
+        "١٠٠"
+      ],
+      "UNIT_PRICE": [
+        "٢,٥٩٤",
+        "٤٠٧٦١",
+        "3",
+        "٤,٢٠١",
+        "4",
+        "٨٨٨",
+        "١,٥٤٤",
+        "١,٢٣٣",
+        "٢٥٠",
+        "٢,٤٣٧"
+      ],
+      "TAX": [],
+      "TOTAL_AMOUNT": []
+    }
+  },
+  {
+    "sample_id": "SA_03003104",
+    "ocr_engine": "easyocr",
+    "entities": {
+      "INVOICE_NUMBER": [
+        "INV-16666"
+      ],
+      "INVOICE_DATE": [],
+      "SELLER_NAME": [
+        "عة الإتقان"
+      ],
+      "BUYER_NAME": [
+        "شركة الإتقان للصناعة",
+        "للصناعة"
+      ],
+      "PRODUCT_NAME": [
+        "استضافة موقع )",
+        "مياه معدنية ٢٤ حبة",
+        "٠"
+      ],
+      "QUANTITY": [],
+      "UNIT_PRICE": [
+        "2,994.80",
+        "13,274.41",
+        "541.03"
+      ],
+      "TAX": [
+        "15,266.00"
+      ],
+      "TOTAL_AMOUNT": []
+    }
+  }
+]
