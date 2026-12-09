@@ -1,0 +1,57 @@
+INVOICE
+Apex
+Invoice No  : INV-14403
+TRN: 482438639342519
+Issue Date: 11/12/2026
+Due Date: 25/12/2026
+Bill To
+Billed By
+Summit Trading Ltd
+Apex Contracting Ltd
+TRN: 685836272863302
+IBAN: GB27530297984290722236
+524506789
+Line Total
+Unit Price
+Qt
+Product
+4,656.36
+776.06
+Coffee Beans Ikg
+4,824.67
+19
+253.93
+Web Hosting (1 yr)
+2,296.87
+6
+402.96
+Printer Toner
+5,281.26
+13
+451.39
+Cloud Storage 1TB
+3,661.30
+5
+770.80
+Coffee Beans Ikg
+1,639.44
+4
+409.86
+USB-C Cable
+3.916.58
+8
+543.97
+Paint Bucket 5L
+196.56
+36.40
+Maintenance Contract
+26,473.04 $
+Net Amount
+1,357.42 $
+Discount
+2,647.30 $
+Total VAT
+Grand Total
+29,120.34 $
+Thank
+you!

@@ -1,0 +1,1 @@
+Invoice Invoice No.: INV-56228 Date: 24/11/2026 Due: 28/11/2026 Billed By: Apex Contracting Ltd. — VAT No.: 339524700513291 — Bank IBAN: GB87477640975940453146 Customer: Summit Contracting Inc. — VAT No.: 824392521740889 Product Quantity UOM Price Tax Total 1 A4 Paper Ream 9 unit 30.46 5% 274.14 - Net Amount: 274.14 $ - Total VAT: 13.71 $ - Shipping: 44.85 $ - Total: 333.00 $
