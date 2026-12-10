@@ -1,4 +1,0 @@
-model,mean,entity_f1_proxy,invoice_number,invoice_date,seller_name,buyer_name,tax,total_amount,product_name,quantity,unit_price
-gemma,0.33,0.33,0.42,0.45,0.22,0.18,0.28,0.48,0.42,0.36,0.2
-llama,0.12,0.12,0.15,0.35,0.05,0.05,0.05,0.3,0.06,0.0,0.05
-qwen,0.54,0.54,0.68,0.75,0.52,0.28,0.42,0.9,0.56,0.45,0.31
