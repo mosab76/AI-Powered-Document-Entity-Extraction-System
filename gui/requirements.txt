@@ -1,0 +1,8 @@
+gradio
+transformers
+accelerate
+bitsandbytes
+qwen-vl-utils
+pandas
+openpyxl
+pillow
