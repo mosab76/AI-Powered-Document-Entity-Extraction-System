@@ -1,0 +1,35 @@
+{
+  "invoice_number": "INV-2026-1047",
+  "invoice_date": "14/12/2026",
+  "seller_name": "شركة النور للتجارة",
+  "buyer_name": "مؤسسة الجمال للتجارية",
+  "line_items": [
+    {
+      "product_name": "لاب توب",
+      "quantity": "2",
+      "unit_price": "25,000.00"
+    },
+    {
+      "product_name": "ماوس لاسلكي",
+      "quantity": "5",
+      "unit_price": "750.00"
+    },
+    {
+      "product_name": "كيبورد",
+      "quantity": "5",
+      "unit_price": "850.00"
+    },
+    {
+      "product_name": "شاحن محمول",
+      "quantity": "3",
+      "unit_price": "1,200.00"
+    },
+    {
+      "product_name": "شنطة لابتوب",
+      "quantity": "2",
+      "unit_price": "1,100.00"
+    }
+  ],
+  "tax": "VAT 14%",
+  "total_amount": "70,293.20"
+}
