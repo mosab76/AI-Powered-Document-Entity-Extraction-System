@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "SA_03001110",
+    "lang": "ar",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 49.73,
+    "output_tokens": 355,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "72214-INV",
+      "invoice_date": "١٣/٠٧/٢٠٢٣",
+      "seller_name": "مؤسسة الإتقان للمقاولات للتجارة المحدودة",
+      "buyer_name": "مجموعة الرياض للتجارة المحدودة",
+      "line_items": [
+        {
+          "product_name": "كابل USB-C",
+          "quantity": "١٤",
+          "unit_price": "١٤٤٤.٤٢"
+        },
+        {
+          "product_name": "شاحنة LED بوصة ٢٤",
+          "quantity": "٨",
+          "unit_price": "٣٥٢.٠٨"
+        },
+        {
+          "product_name": "ززمة ورق A4",
+          "quantity": "١٧",
+          "unit_price": "٩٦.٧٣"
+        },
+        {
+          "product_name": "حامل لابتوب",
+          "quantity": "٣",
+          "unit_price": "٤٥٩.٣٥"
+        },
+        {
+          "product_name": "ززمة ورق A4",
+          "quantity": "١٨",
+          "unit_price": "٢٥٤.٤٣"
+        }
+      ],
+      "tax": "١١٩٥٦.٨٧",
+      "total_amount": "١٣٨٠١.٨١"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"72214-INV\",\n  \"invoice_date\": \"١٣/٠٧/٢٠٢٣\",\n  \"seller_name\": \"مؤسسة الإتقان للمقاولات للتجارة المحدودة\",\n  \"buyer_name\": \"مجموعة الرياض للتجارة المحدودة\",\n  \"line_items\": [\n    {\n      \"product_name\": \"كابل USB-C\",\n      \"quantity\": \"١٤\",\n      \"unit_price\": \"١٤٤٤.٤٢\"\n    },\n    {\n      \"product_name\": \"شاحنة LED بوصة ٢٤\",\n      \"quantity\": \"٨\",\n      \"unit_price\": \"٣٥٢.٠٨\"\n    },\n    {\n      \"product_name\": \"ززمة ورق A4\",\n      \"quantity\": \"١٧\",\n      \"unit_price\": \"٩٦.٧٣\"\n    },\n    {\n      \"product_name\": \"حامل لابتوب\",\n      \"quantity\": \"٣\",\n      \"unit_price\": \"٤٥٩.٣٥\"\n    },\n    {\n      \"product_name\": \"ززمة ورق A4\",\n      \"quantity\": \"١٨\",\n      \"unit_price\": \"٢٥٤.٤٣\"\n    }\n  ],\n  \"tax\": \"١١٩٥٦.٨٧\",\n  \"total_amount\": \"١٣٨٠١.٨١\"\n}\n```"
+  },
+  {
+    "id": "AE_03000832",
+    "lang": "ar",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 57.71,
+    "output_tokens": 424,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "6648-INV",
+      "invoice_date": "٢٤/٧/٢٠٢٣",
+      "seller_name": "مجموعة النور للتكنية المحدودة",
+      "buyer_name": "شركة النجية التجارية نذم",
+      "line_items": [
+        {
+          "product_name": "حبر طابعة",
+          "quantity": "٧",
+          "unit_price": "٤٣٦,٦٨"
+        },
+        {
+          "product_name": "رزمة ورق A4",
+          "quantity": "١٧",
+          "unit_price": "٢١٥,٢٣"
+        },
+        {
+          "product_name": "حبر طابعة",
+          "quantity": "٧",
+          "unit_price": "٦١٧,٢٤"
+        },
+        {
+          "product_name": "كرسي مكتب",
+          "quantity": "٢٠",
+          "unit_price": "٢٣٣,٢٦"
+        },
+        {
+          "product_name": "دفتر ملاحظات",
+          "quantity": "١٩",
+          "unit_price": "٤١٥,٢١"
+        },
+        {
+          "product_name": "حامل لابتوب",
+          "quantity": "١٦",
+          "unit_price": "٧٦٨,٢٨"
+        },
+        {
+          "product_name": "USB-C كابل",
+          "quantity": "١٩",
+          "unit_price": "٥٥٦,٣٠"
+        },
+        {
+          "product_name": "استضافة موقع (سنة)",
+          "quantity": "٧",
+          "unit_price": "٥٨٨,٨٧"
+        }
+      ],
+      "tax": "٢٠,٥٤٢,٩٤",
+      "total_amount": "٥٣,٤٤٩,٠٦"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"6648-INV\",\n  \"invoice_date\": \"٢٤/٧/٢٠٢٣\",\n  \"seller_name\": \"مجموعة النور للتكنية المحدودة\",\n  \"buyer_name\": \"شركة النجية التجارية نذم\",\n  \"line_items\": [\n    {\"product_name\": \"حبر طابعة\", \"quantity\": \"٧\", \"unit_price\": \"٤٣٦,٦٨\"},\n    {\"product_name\": \"رزمة ورق A4\", \"quantity\": \"١٧\", \"unit_price\": \"٢١٥,٢٣\"},\n    {\"product_name\": \"حبر طابعة\", \"quantity\": \"٧\", \"unit_price\": \"٦١٧,٢٤\"},\n    {\"product_name\": \"كرسي مكتب\", \"quantity\": \"٢٠\", \"unit_price\": \"٢٣٣,٢٦\"},\n    {\"product_name\": \"دفتر ملاحظات\", \"quantity\": \"١٩\", \"unit_price\": \"٤١٥,٢١\"},\n    {\"product_name\": \"حامل لابتوب\", \"quantity\": \"١٦\", \"unit_price\": \"٧٦٨,٢٨\"},\n    {\"product_name\": \"USB-C كابل\", \"quantity\": \"١٩\", \"unit_price\": \"٥٥٦,٣٠\"},\n    {\"product_name\": \"استضافة موقع (سنة)\", \"quantity\": \"٧\", \"unit_price\": \"٥٨٨,٨٧\"}\n  ],\n  \"tax\": \"٢٠,٥٤٢,٩٤\",\n  \"total_amount\": \"٥٣,٤٤٩,٠٦\"\n}\n```"
+  },
+  {
+    "id": "AE_03002321",
+    "lang": "ar",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 40.99,
+    "output_tokens": 306,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-80690",
+      "invoice_date": "22/11/2025",
+      "seller_name": "شركة النخبة للخدمات للتجارة المحدودة",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "كرسي مكتب",
+          "quantity": "18",
+          "unit_price": "2,510.46"
+        },
+        {
+          "product_name": "حبر طابعة",
+          "quantity": "10",
+          "unit_price": "7,688.40"
+        },
+        {
+          "product_name": "USB-C كابل",
+          "quantity": "8",
+          "unit_price": "1,820.73"
+        },
+        {
+          "product_name": "تخزين سحابي (1 تيرا)",
+          "quantity": "5",
+          "unit_price": "3,258.31"
+        },
+        {
+          "product_name": "استضافة موقع (سنة)",
+          "quantity": "20",
+          "unit_price": "9,008.47"
+        },
+        {
+          "product_name": "حوب فهوة 1 كجم",
+          "quantity": "5",
+          "unit_price": "1,811.16"
+        }
+      ],
+      "tax": "1,304.88",
+      "total_amount": "27,402.41"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-80690\",\n  \"invoice_date\": \"22/11/2025\",\n  \"seller_name\": \"شركة النخبة للخدمات للتجارة المحدودة\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\"product_name\": \"كرسي مكتب\", \"quantity\": \"18\", \"unit_price\": \"2,510.46\"},\n    {\"product_name\": \"حبر طابعة\", \"quantity\": \"10\", \"unit_price\": \"7,688.40\"},\n    {\"product_name\": \"USB-C كابل\", \"quantity\": \"8\", \"unit_price\": \"1,820.73\"},\n    {\"product_name\": \"تخزين سحابي (1 تيرا)\", \"quantity\": \"5\", \"unit_price\": \"3,258.31\"},\n    {\"product_name\": \"استضافة موقع (سنة)\", \"quantity\": \"20\", \"unit_price\": \"9,008.47\"},\n    {\"product_name\": \"حوب فهوة 1 كجم\", \"quantity\": \"5\", \"unit_price\": \"1,811.16\"}\n  ],\n  \"tax\": \"1,304.88\",\n  \"total_amount\": \"27,402.41\"\n}\n```"
+  },
+  {
+    "id": "EG_03000072",
+    "lang": "ar",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 27.67,
+    "output_tokens": 216,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-33901",
+      "invoice_date": "15/3/2024",
+      "seller_name": "شركة النجر للمقاولات المحدودة",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "HDMI محول",
+          "quantity": "1",
+          "unit_price": "283.63"
+        },
+        {
+          "product_name": "براغي حديد (٠٠)",
+          "quantity": "6",
+          "unit_price": "3,549.80"
+        },
+        {
+          "product_name": "براغي حديد (٠٠)",
+          "quantity": "4",
+          "unit_price": "2,721.08"
+        }
+      ],
+      "tax": "917.63",
+      "total_amount": "7,472.00"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-33901\",\n  \"invoice_date\": \"15/3/2024\",\n  \"seller_name\": \"شركة النجر للمقاولات المحدودة\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\n      \"product_name\": \"HDMI محول\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"283.63\"\n    },\n    {\n      \"product_name\": \"براغي حديد (٠٠)\",\n      \"quantity\": \"6\",\n      \"unit_price\": \"3,549.80\"\n    },\n    {\n      \"product_name\": \"براغي حديد (٠٠)\",\n      \"quantity\": \"4\",\n      \"unit_price\": \"2,721.08\"\n    }\n  ],\n  \"tax\": \"917.63\",\n  \"total_amount\": \"7,472.00\"\n}\n```"
+  },
+  {
+    "id": "AE_03002502",
+    "lang": "ar",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 39.92,
+    "output_tokens": 294,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-9540",
+      "invoice_date": "27/8/2023",
+      "seller_name": "مجموعة الإتقان التجارية المحدودة",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "USB-C كابل",
+          "quantity": "2",
+          "unit_price": "904.34"
+        },
+        {
+          "product_name": "مياه معدنية 2 حبة",
+          "quantity": "11",
+          "unit_price": "3,077.36"
+        },
+        {
+          "product_name": "براغي حديد (100)",
+          "quantity": "10",
+          "unit_price": "381.42"
+        },
+        {
+          "product_name": "خدمة استشارية",
+          "quantity": "8",
+          "unit_price": "4,139.04"
+        },
+        {
+          "product_name": "دلو دهان 5 لتر",
+          "quantity": "17",
+          "unit_price": "6,409.85"
+        },
+        {
+          "product_name": "HDMI محول",
+          "quantity": "16",
+          "unit_price": "1,271.04"
+        }
+      ],
+      "tax": "809.15",
+      "total_amount": "16,992.00"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-9540\",\n  \"invoice_date\": \"27/8/2023\",\n  \"seller_name\": \"مجموعة الإتقان التجارية المحدودة\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\"product_name\": \"USB-C كابل\", \"quantity\": \"2\", \"unit_price\": \"904.34\"},\n    {\"product_name\": \"مياه معدنية 2 حبة\", \"quantity\": \"11\", \"unit_price\": \"3,077.36\"},\n    {\"product_name\": \"براغي حديد (100)\", \"quantity\": \"10\", \"unit_price\": \"381.42\"},\n    {\"product_name\": \"خدمة استشارية\", \"quantity\": \"8\", \"unit_price\": \"4,139.04\"},\n    {\"product_name\": \"دلو دهان 5 لتر\", \"quantity\": \"17\", \"unit_price\": \"6,409.85\"},\n    {\"product_name\": \"HDMI محول\", \"quantity\": \"16\", \"unit_price\": \"1,271.04\"}\n  ],\n  \"tax\": \"809.15\",\n  \"total_amount\": \"16,992.00\"\n}\n```"
+  },
+  {
+    "id": "IR_STYLE_03002329",
+    "lang": "ar",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 26.59,
+    "output_tokens": 156,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV:77927",
+      "invoice_date": "١٣/١١/٢٠٢٣",
+      "seller_name": "شركة الرواد للمقاولات",
+      "buyer_name": "شركة النور للخدمات ذميم",
+      "line_items": [
+        {
+          "product_name": "# استضافة موقع (سنة)",
+          "quantity": "1",
+          "unit_price": "١٣,٣٣"
+        }
+      ],
+      "tax": "١٠,٠٣",
+      "total_amount": "٢٤٥,٠٣"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV:77927\",\n  \"invoice_date\": \"١٣/١١/٢٠٢٣\",\n  \"seller_name\": \"شركة الرواد للمقاولات\",\n  \"buyer_name\": \"شركة النور للخدمات ذميم\",\n  \"line_items\": [\n    {\n      \"product_name\": \"# استضافة موقع (سنة)\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"١٣,٣٣\"\n    }\n  ],\n  \"tax\": \"١٠,٠٣\",\n  \"total_amount\": \"٢٤٥,٠٣\"\n}\n```"
+  },
+  {
+    "id": "IR_STYLE_03000600",
+    "lang": "ar",
+    "tier": "heavy",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 42.37,
+    "output_tokens": 338,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-9987",
+      "invoice_date": "٢٣/٣/٢٠٢٣",
+      "seller_name": "مجموعة الأمل المثلية المتحدة",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "كابل USB-C",
+          "quantity": "3",
+          "unit_price": "١,٣٣١.٧٦"
+        },
+        {
+          "product_name": "شاشة LED 24 بوصة",
+          "quantity": "1",
+          "unit_price": "٣,١٥٧.٩٥"
+        },
+        {
+          "product_name": "كابل USB-C",
+          "quantity": "1",
+          "unit_price": "٧٤٠.١١"
+        },
+        {
+          "product_name": "تخزين سحابي 1 تيرا",
+          "quantity": "1",
+          "unit_price": "١,٧٧٨٥.٧٨"
+        },
+        {
+          "product_name": "دفتر ملاحظات",
+          "quantity": "11",
+          "unit_price": "٣,٨٢٢.٨٣"
+        }
+      ],
+      "tax": "٩٧٥.١٩",
+      "total_amount": "١١,٨٤١.٠٠"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-9987\",\n  \"invoice_date\": \"٢٣/٣/٢٠٢٣\",\n  \"seller_name\": \"مجموعة الأمل المثلية المتحدة\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\n      \"product_name\": \"كابل USB-C\",\n      \"quantity\": \"3\",\n      \"unit_price\": \"١,٣٣١.٧٦\"\n    },\n    {\n      \"product_name\": \"شاشة LED 24 بوصة\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"٣,١٥٧.٩٥\"\n    },\n    {\n      \"product_name\": \"كابل USB-C\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"٧٤٠.١١\"\n    },\n    {\n      \"product_name\": \"تخزين سحابي 1 تيرا\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"١,٧٧٨٥.٧٨\"\n    },\n    {\n      \"product_name\": \"دفتر ملاحظات\",\n      \"quantity\": \"11\",\n      \"unit_price\": \"٣,٨٢٢.٨٣\"\n    }\n  ],\n  \"tax\": \"٩٧٥.١٩\",\n  \"total_amount\": \"١١,٨٤١.٠٠\"\n}\n```"
+  },
+  {
+    "id": "SA_03003104",
+    "lang": "ar",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 28.62,
+    "output_tokens": 183,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-16666",
+      "invoice_date": "18/8/2023",
+      "seller_name": "مجموعة الإتقان للصناعة",
+      "buyer_name": "شركة الإتقان للصناعة",
+      "line_items": [
+        {
+          "product_name": "استئصال موقع (سنا)",
+          "quantity": "16",
+          "unit_price": "676.29"
+        },
+        {
+          "product_name": "مياه معدنية 24 جبة",
+          "quantity": "10",
+          "unit_price": "299.48"
+        }
+      ],
+      "tax": "2,994.80",
+      "total_amount": "15,266.00"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-16666\",\n  \"invoice_date\": \"18/8/2023\",\n  \"seller_name\": \"مجموعة الإتقان للصناعة\",\n  \"buyer_name\": \"شركة الإتقان للصناعة\",\n  \"line_items\": [\n    {\n      \"product_name\": \"استئصال موقع (سنا)\",\n      \"quantity\": \"16\",\n      \"unit_price\": \"676.29\"\n    },\n    {\n      \"product_name\": \"مياه معدنية 24 جبة\",\n      \"quantity\": \"10\",\n      \"unit_price\": \"299.48\"\n    }\n  ],\n  \"tax\": \"2,994.80\",\n  \"total_amount\": \"15,266.00\"\n}\n```"
+  },
+  {
+    "id": "EG_03003091",
+    "lang": "ar",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 39.38,
+    "output_tokens": 307,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "91963-INV",
+      "invoice_date": "١٢/٦/٢٠٢٥",
+      "seller_name": "مؤسسة الواحة للمقاولات ذ.م.م",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "HDMI محول",
+          "quantity": "١٠",
+          "unit_price": "٧،٦٤٨،٠٠٠"
+        },
+        {
+          "product_name": "استضافة موقع (سنة)",
+          "quantity": "٤",
+          "unit_price": "٥٩٣،٩٨"
+        },
+        {
+          "product_name": "حامل لابتوب",
+          "quantity": "١٧",
+          "unit_price": "٣،٩٠١،٣٣"
+        },
+        {
+          "product_name": "دفتر ملاحظات",
+          "quantity": "١١",
+          "unit_price": "٤،٩٩٦،٦٣"
+        }
+      ],
+      "tax": "٢،٣٩٩،٥٩",
+      "total_amount": "١٩،٥٣٩،٥٣ ج.م"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"91963-INV\",\n  \"invoice_date\": \"١٢/٦/٢٠٢٥\",\n  \"seller_name\": \"مؤسسة الواحة للمقاولات ذ.م.م\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\n      \"product_name\": \"HDMI محول\",\n      \"quantity\": \"١٠\",\n      \"unit_price\": \"٧،٦٤٨،٠٠٠\"\n    },\n    {\n      \"product_name\": \"استضافة موقع (سنة)\",\n      \"quantity\": \"٤\",\n      \"unit_price\": \"٥٩٣،٩٨\"\n    },\n    {\n      \"product_name\": \"حامل لابتوب\",\n      \"quantity\": \"١٧\",\n      \"unit_price\": \"٣،٩٠١،٣٣\"\n    },\n    {\n      \"product_name\": \"دفتر ملاحظات\",\n      \"quantity\": \"١١\",\n      \"unit_price\": \"٤،٩٩٦،٦٣\"\n    }\n  ],\n  \"tax\": \"٢،٣٩٩،٥٩\",\n  \"total_amount\": \"١٩،٥٣٩،٥٣ ج.م\"\n}\n```"
+  },
+  {
+    "id": "IR_STYLE_03000769",
+    "lang": "ar",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 28.56,
+    "output_tokens": 166,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-8175",
+      "invoice_date": "٢٧/١٢/٢٠٢٣",
+      "seller_name": "شركة الانقان للتجارة ذ.م.",
+      "buyer_name": "شركة النخية للتنقيبة",
+      "line_items": [
+        {
+          "product_name": "خدمة استشارية",
+          "quantity": "٨",
+          "unit_price": "١٢٧,٨٦"
+        }
+      ],
+      "tax": "٩٢٠,٥٩",
+      "total_amount": "١,٠٠٠,٣٤٣"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-8175\",\n  \"invoice_date\": \"٢٧/١٢/٢٠٢٣\",\n  \"seller_name\": \"شركة الانقان للتجارة ذ.م.\",\n  \"buyer_name\": \"شركة النخية للتنقيبة\",\n  \"line_items\": [\n    {\n      \"product_name\": \"خدمة استشارية\",\n      \"quantity\": \"٨\",\n      \"unit_price\": \"١٢٧,٨٦\"\n    }\n  ],\n  \"tax\": \"٩٢٠,٥٩\",\n  \"total_amount\": \"١,٠٠٠,٣٤٣\"\n}\n```"
+  },
+  {
+    "id": "IR_STYLE_03003084",
+    "lang": "ar",
+    "tier": "scan",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 53.45,
+    "output_tokens": 415,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-76129",
+      "invoice_date": "١٩/٠١/٢٠٢٦",
+      "seller_name": "مؤسسة الرواد للخدمات ذ.م.م",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "دفتر ملاحظات",
+          "quantity": "٢",
+          "unit_price": "٦١٩,١٢"
+        },
+        {
+          "product_name": "خيمة اشتراية",
+          "quantity": "١٩",
+          "unit_price": "٣,١٠٢,٩٧"
+        },
+        {
+          "product_name": "محمول HDMI",
+          "quantity": "١٢",
+          "unit_price": "٨,٣٧٠,٠٢"
+        },
+        {
+          "product_name": "حوب قهوة ١ كجم",
+          "quantity": "١٢",
+          "unit_price": "٢,١٠٣,٢٢"
+        },
+        {
+          "product_name": "كابل USB-C",
+          "quantity": "١٣",
+          "unit_price": "٩,٩٧٦,٥٩"
+        },
+        {
+          "product_name": "دفتر ملاحظات",
+          "quantity": "٢٠",
+          "unit_price": "٢,٥٧٥,٦٠"
+        },
+        {
+          "product_name": "شاشة LED ٢٤ بوصة",
+          "quantity": "٧",
+          "unit_price": "٢,٥٧٥,٦٨"
+        }
+      ],
+      "tax": "٢٩,٣٢٤,٥٠",
+      "total_amount": "٣١,٩٦٣,٧٠"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-76129\",\n  \"invoice_date\": \"١٩/٠١/٢٠٢٦\",\n  \"seller_name\": \"مؤسسة الرواد للخدمات ذ.م.م\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\"product_name\": \"دفتر ملاحظات\", \"quantity\": \"٢\", \"unit_price\": \"٦١٩,١٢\"},\n    {\"product_name\": \"خيمة اشتراية\", \"quantity\": \"١٩\", \"unit_price\": \"٣,١٠٢,٩٧\"},\n    {\"product_name\": \"محمول HDMI\", \"quantity\": \"١٢\", \"unit_price\": \"٨,٣٧٠,٠٢\"},\n    {\"product_name\": \"حوب قهوة ١ كجم\", \"quantity\": \"١٢\", \"unit_price\": \"٢,١٠٣,٢٢\"},\n    {\"product_name\": \"كابل USB-C\", \"quantity\": \"١٣\", \"unit_price\": \"٩,٩٧٦,٥٩\"},\n    {\"product_name\": \"دفتر ملاحظات\", \"quantity\": \"٢٠\", \"unit_price\": \"٢,٥٧٥,٦٠\"},\n    {\"product_name\": \"شاشة LED ٢٤ بوصة\", \"quantity\": \"٧\", \"unit_price\": \"٢,٥٧٥,٦٨\"}\n  ],\n  \"tax\": \"٢٩,٣٢٤,٥٠\",\n  \"total_amount\": \"٣١,٩٦٣,٧٠\"\n}\n```"
+  },
+  {
+    "id": "GENERIC_EN_03002504",
+    "lang": "en",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 44.79,
+    "output_tokens": 301,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-68273",
+      "invoice_date": "5/2/2023",
+      "seller_name": "Oasis Services",
+      "buyer_name": "Vertex Trading Inc.",
+      "line_items": [
+        {
+          "product_name": "Wireless Mouse",
+          "quantity": "10",
+          "unit_price": "352.74"
+        },
+        {
+          "product_name": "A4 Paper Ream",
+          "quantity": "1",
+          "unit_price": "154.06"
+        },
+        {
+          "product_name": "Mechanical Keyboard",
+          "quantity": "16",
+          "unit_price": "360.57"
+        },
+        {
+          "product_name": "LED Monitor 24\" ",
+          "quantity": "9",
+          "unit_price": "159.44"
+        },
+        {
+          "product_name": "Wireless Mouse",
+          "quantity": "8",
+          "unit_price": "226.75"
+        },
+        {
+          "product_name": "Mechanical Keyboard",
+          "quantity": "17",
+          "unit_price": "778.26"
+        },
+        {
+          "product_name": "Mechanical Keyboard",
+          "quantity": "13",
+          "unit_price": "760.74"
+        }
+      ],
+      "tax": "6,972.05 $",
+      "total_amount": "41,832.00 $"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-68273\",\n  \"invoice_date\": \"5/2/2023\",\n  \"seller_name\": \"Oasis Services\",\n  \"buyer_name\": \"Vertex Trading Inc.\",\n  \"line_items\": [\n    {\"product_name\": \"Wireless Mouse\", \"quantity\": \"10\", \"unit_price\": \"352.74\"},\n    {\"product_name\": \"A4 Paper Ream\", \"quantity\": \"1\", \"unit_price\": \"154.06\"},\n    {\"product_name\": \"Mechanical Keyboard\", \"quantity\": \"16\", \"unit_price\": \"360.57\"},\n    {\"product_name\": \"LED Monitor 24\\\" \", \"quantity\": \"9\", \"unit_price\": \"159.44\"},\n    {\"product_name\": \"Wireless Mouse\", \"quantity\": \"8\", \"unit_price\": \"226.75\"},\n    {\"product_name\": \"Mechanical Keyboard\", \"quantity\": \"17\", \"unit_price\": \"778.26\"},\n    {\"product_name\": \"Mechanical Keyboard\", \"quantity\": \"13\", \"unit_price\": \"760.74\"}\n  ],\n  \"tax\": \"6,972.05 $\",\n  \"total_amount\": \"41,832.00 $\"\n}\n```"
+  },
+  {
+    "id": "IR_STYLE_03000176",
+    "lang": "ar",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 38.87,
+    "output_tokens": 318,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-52908",
+      "invoice_date": "١٢/١٢/٢٠٢٦",
+      "seller_name": "مؤسسة النخبا للصناعة",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "براغي حديد (١٠٠)",
+          "quantity": "١٧",
+          "unit_price": "١٠,٥٥٣,٧٩"
+        },
+        {
+          "product_name": "حبر طباعة",
+          "quantity": "٧",
+          "unit_price": "٢,٣١٩,٨٥"
+        },
+        {
+          "product_name": "USB-C كابل",
+          "quantity": "١٤",
+          "unit_price": "٧,٣٠٥,٠٦"
+        },
+        {
+          "product_name": "مياه معدنية ٢٤ حبة",
+          "quantity": "١٠",
+          "unit_price": "١,٠٣٥,٥٠"
+        }
+      ],
+      "tax": "١,٩٠٧,٣٩",
+      "total_amount": "٢٣,١١٨,٠٠"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-52908\",\n  \"invoice_date\": \"١٢/١٢/٢٠٢٦\",\n  \"seller_name\": \"مؤسسة النخبا للصناعة\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\n      \"product_name\": \"براغي حديد (١٠٠)\",\n      \"quantity\": \"١٧\",\n      \"unit_price\": \"١٠,٥٥٣,٧٩\"\n    },\n    {\n      \"product_name\": \"حبر طباعة\",\n      \"quantity\": \"٧\",\n      \"unit_price\": \"٢,٣١٩,٨٥\"\n    },\n    {\n      \"product_name\": \"USB-C كابل\",\n      \"quantity\": \"١٤\",\n      \"unit_price\": \"٧,٣٠٥,٠٦\"\n    },\n    {\n      \"product_name\": \"مياه معدنية ٢٤ حبة\",\n      \"quantity\": \"١٠\",\n      \"unit_price\": \"١,٠٣٥,٥٠\"\n    }\n  ],\n  \"tax\": \"١,٩٠٧,٣٩\",\n  \"total_amount\": \"٢٣,١١٨,٠٠\"\n}\n```"
+  },
+  {
+    "id": "GENERIC_EN_03000075",
+    "lang": "en",
+    "tier": "heavy",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 35.64,
+    "output_tokens": 239,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-63957",
+      "invoice_date": "13/7/2024",
+      "seller_name": "Gulf Group",
+      "buyer_name": "Nour Solutions",
+      "line_items": [
+        {
+          "product_name": "Mechanical Keyboard",
+          "quantity": "12",
+          "unit_price": "365.86"
+        },
+        {
+          "product_name": "Laptop Stand",
+          "quantity": "17",
+          "unit_price": "167.73"
+        },
+        {
+          "product_name": "Office Chair",
+          "quantity": "15",
+          "unit_price": "434.94"
+        },
+        {
+          "product_name": "Notebook",
+          "quantity": "6",
+          "unit_price": "22.76"
+        },
+        {
+          "product_name": "Web Hosting (1 yr)",
+          "quantity": "1",
+          "unit_price": "649.67"
+        }
+      ],
+      "tax": "2,868.90 $",
+      "total_amount": "17,213.00 $"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-63957\",\n  \"invoice_date\": \"13/7/2024\",\n  \"seller_name\": \"Gulf Group\",\n  \"buyer_name\": \"Nour Solutions\",\n  \"line_items\": [\n    {\"product_name\": \"Mechanical Keyboard\", \"quantity\": \"12\", \"unit_price\": \"365.86\"},\n    {\"product_name\": \"Laptop Stand\", \"quantity\": \"17\", \"unit_price\": \"167.73\"},\n    {\"product_name\": \"Office Chair\", \"quantity\": \"15\", \"unit_price\": \"434.94\"},\n    {\"product_name\": \"Notebook\", \"quantity\": \"6\", \"unit_price\": \"22.76\"},\n    {\"product_name\": \"Web Hosting (1 yr)\", \"quantity\": \"1\", \"unit_price\": \"649.67\"}\n  ],\n  \"tax\": \"2,868.90 $\",\n  \"total_amount\": \"17,213.00 $\"\n}\n```"
+  },
+  {
+    "id": "GENERIC_EN_03003617",
+    "lang": "en",
+    "tier": "photo",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 22.59,
+    "output_tokens": 125,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-71737",
+      "invoice_date": "24/8/2024",
+      "seller_name": "Nour Technologies",
+      "buyer_name": "Pioneer Technologies Ltd.",
+      "line_items": [
+        {
+          "product_name": "HDMI Adapter",
+          "quantity": "pcs",
+          "unit_price": "13.61"
+        }
+      ],
+      "tax": "21.98 $",
+      "total_amount": "242.00 $"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-71737\",\n  \"invoice_date\": \"24/8/2024\",\n  \"seller_name\": \"Nour Technologies\",\n  \"buyer_name\": \"Pioneer Technologies Ltd.\",\n  \"line_items\": [\n    {\n      \"product_name\": \"HDMI Adapter\",\n      \"quantity\": \"pcs\",\n      \"unit_price\": \"13.61\"\n    }\n  ],\n  \"tax\": \"21.98 $\",\n  \"total_amount\": \"242.00 $\"\n}\n```"
+  },
+  {
+    "id": "AE_03001906",
+    "lang": "ar",
+    "tier": "heavy",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 45.11,
+    "output_tokens": 306,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-87652",
+      "invoice_date": "19/10/2023",
+      "seller_name": "شركة الواحة النقية ذ م م",
+      "buyer_name": "مجموعة التور للصناعة للتجارة المحدودة",
+      "line_items": [
+        {
+          "product_name": "كرسي مكتب",
+          "quantity": "8",
+          "unit_price": "33.05"
+        },
+        {
+          "product_name": "HDMI محول",
+          "quantity": "17",
+          "unit_price": "601.23"
+        },
+        {
+          "product_name": "حوب قيورة ١ كجم",
+          "quantity": "7",
+          "unit_price": "200.95"
+        },
+        {
+          "product_name": "دفتر ملاحظات",
+          "quantity": "9",
+          "unit_price": "130.81"
+        },
+        {
+          "product_name": "خدمة اشتراكية",
+          "quantity": "17",
+          "unit_price": "187.83"
+        },
+        {
+          "product_name": "تخزين سحابي ١ تيرا",
+          "quantity": "4",
+          "unit_price": "400.82"
+        }
+      ],
+      "tax": "1,768.15 د.ا",
+      "total_amount": "17,952.36 د.ا"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-87652\",\n  \"invoice_date\": \"19/10/2023\",\n  \"seller_name\": \"شركة الواحة النقية ذ م م\",\n  \"buyer_name\": \"مجموعة التور للصناعة للتجارة المحدودة\",\n  \"line_items\": [\n    {\"product_name\": \"كرسي مكتب\", \"quantity\": \"8\", \"unit_price\": \"33.05\"},\n    {\"product_name\": \"HDMI محول\", \"quantity\": \"17\", \"unit_price\": \"601.23\"},\n    {\"product_name\": \"حوب قيورة ١ كجم\", \"quantity\": \"7\", \"unit_price\": \"200.95\"},\n    {\"product_name\": \"دفتر ملاحظات\", \"quantity\": \"9\", \"unit_price\": \"130.81\"},\n    {\"product_name\": \"خدمة اشتراكية\", \"quantity\": \"17\", \"unit_price\": \"187.83\"},\n    {\"product_name\": \"تخزين سحابي ١ تيرا\", \"quantity\": \"4\", \"unit_price\": \"400.82\"}\n  ],\n  \"tax\": \"1,768.15 د.ا\",\n  \"total_amount\": \"17,952.36 د.ا\"\n}\n```"
+  },
+  {
+    "id": "EG_03000418",
+    "lang": "ar",
+    "tier": "photo",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 50.4,
+    "output_tokens": 357,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-30881",
+      "invoice_date": "11/10/2026",
+      "seller_name": "مجمعه الإلتقا نظم لات",
+      "buyer_name": "مؤسسة الدور العالمية المحدودة",
+      "line_items": [
+        {
+          "product_name": "فازة إلسلكية",
+          "quantity": "15",
+          "unit_price": "4,247.51"
+        },
+        {
+          "product_name": "مياه معدينة ٢٤ جبة",
+          "quantity": "9",
+          "unit_price": "1,577.90"
+        },
+        {
+          "product_name": "لوحة مفاتيح ميكانيكية",
+          "quantity": "8",
+          "unit_price": "2,320.34"
+        },
+        {
+          "product_name": "HDMI محول",
+          "quantity": "14",
+          "unit_price": "830.47"
+        },
+        {
+          "product_name": "نلو دهان ٥ لتر",
+          "quantity": "6",
+          "unit_price": "3,749.94"
+        },
+        {
+          "product_name": "فازة إلسلكية",
+          "quantity": "5",
+          "unit_price": "2,278.08"
+        }
+      ],
+      "tax": "1,158.20",
+      "total_amount": "17,124.86"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-30881\",\n  \"invoice_date\": \"11/10/2026\",\n  \"seller_name\": \"مجمعه الإلتقا نظم لات\",\n  \"buyer_name\": \"مؤسسة الدور العالمية المحدودة\",\n  \"line_items\": [\n    {\n      \"product_name\": \"فازة إلسلكية\",\n      \"quantity\": \"15\",\n      \"unit_price\": \"4,247.51\"\n    },\n    {\n      \"product_name\": \"مياه معدينة ٢٤ جبة\",\n      \"quantity\": \"9\",\n      \"unit_price\": \"1,577.90\"\n    },\n    {\n      \"product_name\": \"لوحة مفاتيح ميكانيكية\",\n      \"quantity\": \"8\",\n      \"unit_price\": \"2,320.34\"\n    },\n    {\n      \"product_name\": \"HDMI محول\",\n      \"quantity\": \"14\",\n      \"unit_price\": \"830.47\"\n    },\n    {\n      \"product_name\": \"نلو دهان ٥ لتر\",\n      \"quantity\": \"6\",\n      \"unit_price\": \"3,749.94\"\n    },\n    {\n      \"product_name\": \"فازة إلسلكية\",\n      \"quantity\": \"5\",\n      \"unit_price\": \"2,278.08\"\n    }\n  ],\n  \"tax\": \"1,158.20\",\n  \"total_amount\": \"17,124.86\"\n}\n```"
+  },
+  {
+    "id": "IR_STYLE_03003135",
+    "lang": "ar",
+    "tier": "heavy",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 46.86,
+    "output_tokens": 323,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-٣٦٩٩٥",
+      "invoice_date": "٢٢/٧/٢٠٢٣",
+      "seller_name": "شركة الرواد للصناعة",
+      "buyer_name": "مجموعة الواحة العالمية ذ.م.م",
+      "line_items": [
+        {
+          "product_name": "طية",
+          "quantity": "٨",
+          "unit_price": "٢٧٦,١١"
+        },
+        {
+          "product_name": "كرتون",
+          "quantity": "١٦",
+          "unit_price": "٢٠٦,٣٥"
+        },
+        {
+          "product_name": "ساعة",
+          "quantity": "١٥",
+          "unit_price": "٥٧٨,٨٦"
+        },
+        {
+          "product_name": "لتر",
+          "quantity": "١٩",
+          "unit_price": "٢٣٢,٣٦"
+        },
+        {
+          "product_name": "لتر",
+          "quantity": "٩",
+          "unit_price": "٧٩,٧٠"
+        }
+      ],
+      "tax": "١٦,٠٢",
+      "total_amount": "٢٠,٣٩٥,١١"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-٣٦٩٩٥\",\n  \"invoice_date\": \"٢٢/٧/٢٠٢٣\",\n  \"seller_name\": \"شركة الرواد للصناعة\",\n  \"buyer_name\": \"مجموعة الواحة العالمية ذ.م.م\",\n  \"line_items\": [\n    {\n      \"product_name\": \"طية\",\n      \"quantity\": \"٨\",\n      \"unit_price\": \"٢٧٦,١١\"\n    },\n    {\n      \"product_name\": \"كرتون\",\n      \"quantity\": \"١٦\",\n      \"unit_price\": \"٢٠٦,٣٥\"\n    },\n    {\n      \"product_name\": \"ساعة\",\n      \"quantity\": \"١٥\",\n      \"unit_price\": \"٥٧٨,٨٦\"\n    },\n    {\n      \"product_name\": \"لتر\",\n      \"quantity\": \"١٩\",\n      \"unit_price\": \"٢٣٢,٣٦\"\n    },\n    {\n      \"product_name\": \"لتر\",\n      \"quantity\": \"٩\",\n      \"unit_price\": \"٧٩,٧٠\"\n    }\n  ],\n  \"tax\": \"١٦,٠٢\",\n  \"total_amount\": \"٢٠,٣٩٥,١١\"\n}\n```"
+  },
+  {
+    "id": "GENERIC_EN_03003805",
+    "lang": "en",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 45.46,
+    "output_tokens": 308,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-99071",
+      "invoice_date": "18/7/2026",
+      "seller_name": "Nour Industries LLC",
+      "buyer_name": "Riyadh Group Co.",
+      "line_items": [
+        {
+          "product_name": "Coffee Beans 1kg",
+          "quantity": "20",
+          "unit_price": "597.44"
+        },
+        {
+          "product_name": "A4 Paper Ream",
+          "quantity": "19",
+          "unit_price": "637.95"
+        },
+        {
+          "product_name": "Consulting Service",
+          "quantity": "18",
+          "unit_price": "539.08"
+        },
+        {
+          "product_name": "Wireless Mouse",
+          "quantity": "8",
+          "unit_price": "189.49"
+        },
+        {
+          "product_name": "USB-C Cable",
+          "quantity": "7",
+          "unit_price": "54.30"
+        },
+        {
+          "product_name": "Mineral Water 24x",
+          "quantity": "19",
+          "unit_price": "362.18"
+        },
+        {
+          "product_name": "Printer Toner",
+          "quantity": "13",
+          "unit_price": "126.66"
+        }
+      ],
+      "tax": "2,175.77 $",
+      "total_amount": "45,691.00 $"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-99071\",\n  \"invoice_date\": \"18/7/2026\",\n  \"seller_name\": \"Nour Industries LLC\",\n  \"buyer_name\": \"Riyadh Group Co.\",\n  \"line_items\": [\n    {\"product_name\": \"Coffee Beans 1kg\", \"quantity\": \"20\", \"unit_price\": \"597.44\"},\n    {\"product_name\": \"A4 Paper Ream\", \"quantity\": \"19\", \"unit_price\": \"637.95\"},\n    {\"product_name\": \"Consulting Service\", \"quantity\": \"18\", \"unit_price\": \"539.08\"},\n    {\"product_name\": \"Wireless Mouse\", \"quantity\": \"8\", \"unit_price\": \"189.49\"},\n    {\"product_name\": \"USB-C Cable\", \"quantity\": \"7\", \"unit_price\": \"54.30\"},\n    {\"product_name\": \"Mineral Water 24x\", \"quantity\": \"19\", \"unit_price\": \"362.18\"},\n    {\"product_name\": \"Printer Toner\", \"quantity\": \"13\", \"unit_price\": \"126.66\"}\n  ],\n  \"tax\": \"2,175.77 $\",\n  \"total_amount\": \"45,691.00 $\"\n}\n```"
+  },
+  {
+    "id": "SA_03002470",
+    "lang": "ar",
+    "tier": "heavy",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 57.43,
+    "output_tokens": 425,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "77777.INV",
+      "invoice_date": "21/9/2024",
+      "seller_name": "مؤسسة السلام للخدمات ذ م م",
+      "buyer_name": "مجمعه الإقان الصناعة م",
+      "line_items": [
+        {
+          "product_name": "LED شاشة 24 بوصة",
+          "quantity": "3",
+          "unit_price": "٦٥٥,٣٩"
+        },
+        {
+          "product_name": "عقد صيانة",
+          "quantity": "6",
+          "unit_price": "٤٢١,٥٥"
+        },
+        {
+          "product_name": "قارة لاسلكية",
+          "quantity": "1",
+          "unit_price": "٦٢٣,٩٧"
+        },
+        {
+          "product_name": "نول دهان 5 لتر",
+          "quantity": "15",
+          "unit_price": "١٢٠,٨٦"
+        },
+        {
+          "product_name": "رزمة ورق A4",
+          "quantity": "10",
+          "unit_price": "٣٤٩,٥٥"
+        },
+        {
+          "product_name": "نول دهان 5 لتر",
+          "quantity": "10",
+          "unit_price": "٢٧٥,٠١"
+        },
+        {
+          "product_name": "حبر طبعة",
+          "quantity": "10",
+          "unit_price": "٣١٤,٥٢"
+        },
+        {
+          "product_name": "تخزين سحالي 1 نيرا",
+          "quantity": "18",
+          "unit_price": "٧٣٥,٤٨"
+        }
+      ],
+      "tax": "٣٣٠٠١٤,٦٤",
+      "total_amount": "٣٧٩٦٦,٨٤"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"77777.INV\",\n  \"invoice_date\": \"21/9/2024\",\n  \"seller_name\": \"مؤسسة السلام للخدمات ذ م م\",\n  \"buyer_name\": \"مجمعه الإقان الصناعة م\",\n  \"line_items\": [\n    {\"product_name\": \"LED شاشة 24 بوصة\", \"quantity\": \"3\", \"unit_price\": \"٦٥٥,٣٩\"},\n    {\"product_name\": \"عقد صيانة\", \"quantity\": \"6\", \"unit_price\": \"٤٢١,٥٥\"},\n    {\"product_name\": \"قارة لاسلكية\", \"quantity\": \"1\", \"unit_price\": \"٦٢٣,٩٧\"},\n    {\"product_name\": \"نول دهان 5 لتر\", \"quantity\": \"15\", \"unit_price\": \"١٢٠,٨٦\"},\n    {\"product_name\": \"رزمة ورق A4\", \"quantity\": \"10\", \"unit_price\": \"٣٤٩,٥٥\"},\n    {\"product_name\": \"نول دهان 5 لتر\", \"quantity\": \"10\", \"unit_price\": \"٢٧٥,٠١\"},\n    {\"product_name\": \"حبر طبعة\", \"quantity\": \"10\", \"unit_price\": \"٣١٤,٥٢\"},\n    {\"product_name\": \"تخزين سحالي 1 نيرا\", \"quantity\": \"18\", \"unit_price\": \"٧٣٥,٤٨\"}\n  ],\n  \"tax\": \"٣٣٠٠١٤,٦٤\",\n  \"total_amount\": \"٣٧٩٦٦,٨٤\"\n}\n```"
+  },
+  {
+    "id": "SA_03001141",
+    "lang": "ar",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 32.55,
+    "output_tokens": 247,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "24358-INV",
+      "invoice_date": "15/11/2026",
+      "seller_name": "مجموعة الخليج العالمية للتجارة المحدودة",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "تخزين سحابي 1 تيرا",
+          "quantity": "7",
+          "unit_price": "824,46"
+        },
+        {
+          "product_name": "تخزين سحابي 1 تيرا",
+          "quantity": "11",
+          "unit_price": "352,00"
+        },
+        {
+          "product_name": "حروف قهوة 1 كجم",
+          "quantity": "13",
+          "unit_price": "20,20,88"
+        },
+        {
+          "product_name": "لوحة مفاتيح ميكانيكية",
+          "quantity": "20",
+          "unit_price": "13,749,08"
+        }
+      ],
+      "tax": "17,451,42",
+      "total_amount": "26,177,71"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"24358-INV\",\n  \"invoice_date\": \"15/11/2026\",\n  \"seller_name\": \"مجموعة الخليج العالمية للتجارة المحدودة\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\"product_name\": \"تخزين سحابي 1 تيرا\", \"quantity\": \"7\", \"unit_price\": \"824,46\"},\n    {\"product_name\": \"تخزين سحابي 1 تيرا\", \"quantity\": \"11\", \"unit_price\": \"352,00\"},\n    {\"product_name\": \"حروف قهوة 1 كجم\", \"quantity\": \"13\", \"unit_price\": \"20,20,88\"},\n    {\"product_name\": \"لوحة مفاتيح ميكانيكية\", \"quantity\": \"20\", \"unit_price\": \"13,749,08\"}\n  ],\n  \"tax\": \"17,451,42\",\n  \"total_amount\": \"26,177,71\"\n}\n```"
+  },
+  {
+    "id": "EG_03002397",
+    "lang": "ar",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 37.51,
+    "output_tokens": 241,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "70494_INV",
+      "invoice_date": "١٨/٠٨/٢٠٢٣",
+      "seller_name": "شركة الخليج للتقنية",
+      "buyer_name": "مجموعة النور للتجارة المحدودة",
+      "line_items": [
+        {
+          "product_name": "USB-C كابل",
+          "quantity": "12",
+          "unit_price": "٣٩٩,١٢"
+        },
+        {
+          "product_name": "HDMI محول",
+          "quantity": "1",
+          "unit_price": "٥٥٧,٨١"
+        },
+        {
+          "product_name": "خدمة استشارية",
+          "quantity": "6",
+          "unit_price": "٩٩,١٨"
+        }
+      ],
+      "tax": "١٢,٨٥ ج.م",
+      "total_amount": "٦,٧٢٤,٠٠ ج.م"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"70494_INV\",\n  \"invoice_date\": \"١٨/٠٨/٢٠٢٣\",\n  \"seller_name\": \"شركة الخليج للتقنية\",\n  \"buyer_name\": \"مجموعة النور للتجارة المحدودة\",\n  \"line_items\": [\n    {\n      \"product_name\": \"USB-C كابل\",\n      \"quantity\": \"12\",\n      \"unit_price\": \"٣٩٩,١٢\"\n    },\n    {\n      \"product_name\": \"HDMI محول\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"٥٥٧,٨١\"\n    },\n    {\n      \"product_name\": \"خدمة استشارية\",\n      \"quantity\": \"6\",\n      \"unit_price\": \"٩٩,١٨\"\n    }\n  ],\n  \"tax\": \"١٢,٨٥ ج.م\",\n  \"total_amount\": \"٦,٧٢٤,٠٠ ج.م\"\n}\n```"
+  },
+  {
+    "id": "IR_STYLE_03002032",
+    "lang": "ar",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 38.29,
+    "output_tokens": 262,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-35557",
+      "invoice_date": "٢٦/١٠/٢٠٢٥",
+      "seller_name": "مؤسسة رياض العالية المحدودة",
+      "buyer_name": "مؤسسة الرداد التجارية المحدودة",
+      "line_items": [
+        {
+          "product_name": "عقد صيانة",
+          "quantity": "1",
+          "unit_price": "٥٦٧,٦٤"
+        },
+        {
+          "product_name": "كرسي مكتب",
+          "quantity": "2",
+          "unit_price": "٣٥٠,٥٣"
+        },
+        {
+          "product_name": "حامل لابتوب",
+          "quantity": "3",
+          "unit_price": "١١٣,٨٥"
+        },
+        {
+          "product_name": "رزمة ورق A4",
+          "quantity": "4",
+          "unit_price": "٣٧٦,١٧"
+        }
+      ],
+      "tax": "٦٥٣,٣٤",
+      "total_amount": "١٩,٤٨٨,٩٥"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-35557\",\n  \"invoice_date\": \"٢٦/١٠/٢٠٢٥\",\n  \"seller_name\": \"مؤسسة رياض العالية المحدودة\",\n  \"buyer_name\": \"مؤسسة الرداد التجارية المحدودة\",\n  \"line_items\": [\n    {\"product_name\": \"عقد صيانة\", \"quantity\": \"1\", \"unit_price\": \"٥٦٧,٦٤\"},\n    {\"product_name\": \"كرسي مكتب\", \"quantity\": \"2\", \"unit_price\": \"٣٥٠,٥٣\"},\n    {\"product_name\": \"حامل لابتوب\", \"quantity\": \"3\", \"unit_price\": \"١١٣,٨٥\"},\n    {\"product_name\": \"رزمة ورق A4\", \"quantity\": \"4\", \"unit_price\": \"٣٧٦,١٧\"}\n  ],\n  \"tax\": \"٦٥٣,٣٤\",\n  \"total_amount\": \"١٩,٤٨٨,٩٥\"\n}\n```"
+  },
+  {
+    "id": "AE_03004263",
+    "lang": "ar",
+    "tier": "heavy",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 33.15,
+    "output_tokens": 246,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-8656",
+      "invoice_date": "22/11/2024",
+      "seller_name": "شركة التاجر للتصاميم د.و",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "دفتر سلحفات",
+          "quantity": "10",
+          "unit_price": "759.66"
+        },
+        {
+          "product_name": "مجرس HDMI",
+          "quantity": "4",
+          "unit_price": "6.04"
+        },
+        {
+          "product_name": "كرسي مكتب",
+          "quantity": "9",
+          "unit_price": "487.91"
+        },
+        {
+          "product_name": "براغي هند (١٠٠)",
+          "quantity": "2",
+          "unit_price": "547.75"
+        }
+      ],
+      "tax": "997.12",
+      "total_amount": "20,987.67"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-8656\",\n  \"invoice_date\": \"22/11/2024\",\n  \"seller_name\": \"شركة التاجر للتصاميم د.و\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\n      \"product_name\": \"دفتر سلحفات\",\n      \"quantity\": \"10\",\n      \"unit_price\": \"759.66\"\n    },\n    {\n      \"product_name\": \"مجرس HDMI\",\n      \"quantity\": \"4\",\n      \"unit_price\": \"6.04\"\n    },\n    {\n      \"product_name\": \"كرسي مكتب\",\n      \"quantity\": \"9\",\n      \"unit_price\": \"487.91\"\n    },\n    {\n      \"product_name\": \"براغي هند (١٠٠)\",\n      \"quantity\": \"2\",\n      \"unit_price\": \"547.75\"\n    }\n  ],\n  \"tax\": \"997.12\",\n  \"total_amount\": \"20,987.67\"\n}\n```"
+  },
+  {
+    "id": "AE_03001649",
+    "lang": "ar",
+    "tier": "scan",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 35.87,
+    "output_tokens": 231,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-51314",
+      "invoice_date": "20/12/2023",
+      "seller_name": "شركة الإفتتاح للتقنية ذ.م.م.",
+      "buyer_name": "شركة الرياض التجارية المحدودة",
+      "line_items": [
+        {
+          "product_name": "كرسي مكتب",
+          "quantity": "7",
+          "unit_price": "409.26"
+        },
+        {
+          "product_name": "HDMI محول",
+          "quantity": "4",
+          "unit_price": "538.72"
+        },
+        {
+          "product_name": "عقد صيانة",
+          "quantity": "3",
+          "unit_price": "30.24"
+        },
+        {
+          "product_name": "دلو دهان ٥ لتر",
+          "quantity": "3",
+          "unit_price": "140.90"
+        }
+      ],
+      "tax": "276.66 د.إ",
+      "total_amount": "5,809.78 د.إ"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-51314\",\n  \"invoice_date\": \"20/12/2023\",\n  \"seller_name\": \"شركة الإفتتاح للتقنية ذ.م.م.\",\n  \"buyer_name\": \"شركة الرياض التجارية المحدودة\",\n  \"line_items\": [\n    {\"product_name\": \"كرسي مكتب\", \"quantity\": \"7\", \"unit_price\": \"409.26\"},\n    {\"product_name\": \"HDMI محول\", \"quantity\": \"4\", \"unit_price\": \"538.72\"},\n    {\"product_name\": \"عقد صيانة\", \"quantity\": \"3\", \"unit_price\": \"30.24\"},\n    {\"product_name\": \"دلو دهان ٥ لتر\", \"quantity\": \"3\", \"unit_price\": \"140.90\"}\n  ],\n  \"tax\": \"276.66 د.إ\",\n  \"total_amount\": \"5,809.78 د.إ\"\n}\n```"
+  },
+  {
+    "id": "EG_03002456",
+    "lang": "ar",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 28.98,
+    "output_tokens": 221,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "13376-INV",
+      "invoice_date": "٢٠/٤/٢٠٢٦",
+      "seller_name": "شركة الفجر للتجارة ذمم",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "حوب قهوة ١ كجم",
+          "quantity": "١٣",
+          "unit_price": "١٠,٣٩٠.٢٥"
+        },
+        {
+          "product_name": "فأرة لاسلكية",
+          "quantity": "١٩",
+          "unit_price": "٨,٦٤٤.٦٢"
+        }
+      ],
+      "tax": "٢,٦٦٤.٨٨",
+      "total_amount": "٢١,٦٩٩.٧٥"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"13376-INV\",\n  \"invoice_date\": \"٢٠/٤/٢٠٢٦\",\n  \"seller_name\": \"شركة الفجر للتجارة ذمم\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\n      \"product_name\": \"حوب قهوة ١ كجم\",\n      \"quantity\": \"١٣\",\n      \"unit_price\": \"١٠,٣٩٠.٢٥\"\n    },\n    {\n      \"product_name\": \"فأرة لاسلكية\",\n      \"quantity\": \"١٩\",\n      \"unit_price\": \"٨,٦٤٤.٦٢\"\n    }\n  ],\n  \"tax\": \"٢,٦٦٤.٨٨\",\n  \"total_amount\": \"٢١,٦٩٩.٧٥\"\n}\n```"
+  },
+  {
+    "id": "IR_STYLE_03003915",
+    "lang": "ar",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 58.93,
+    "output_tokens": 472,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-20116",
+      "invoice_date": "١٧/٣/٢٠٢٤",
+      "seller_name": "مجموعة الفجر للتجارة ذ.م.",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "كابل USB-C",
+          "quantity": "١١",
+          "unit_price": "٢،٠٨١،٦٣"
+        },
+        {
+          "product_name": "مياط معدنية ٢٤ حبة",
+          "quantity": "١٢",
+          "unit_price": "٦،٣١٥،١٩"
+        },
+        {
+          "product_name": "لوحة مفاتيح ميكانيكية",
+          "quantity": "٧",
+          "unit_price": "٣،٦٠٢،٩٠"
+        },
+        {
+          "product_name": "مياط معدنية ٢٤ حبة",
+          "quantity": "٢٠",
+          "unit_price": "١٢،٦٤٨،٦٨"
+        },
+        {
+          "product_name": "جبر طابعة",
+          "quantity": "١٣",
+          "unit_price": "٧،٣٢٨،٦٢"
+        },
+        {
+          "product_name": "دفتر ملاحظات",
+          "quantity": "٨",
+          "unit_price": "١،٩٨١،١٢"
+        },
+        {
+          "product_name": "شاشة LED ٧٤ بوصة",
+          "quantity": "١١",
+          "unit_price": "٦،١٠٨،٨٥"
+        }
+      ],
+      "tax": "٤٠،٤٦٦،٩٩",
+      "total_amount": "٤٣،١٠٩،٠٠"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-20116\",\n  \"invoice_date\": \"١٧/٣/٢٠٢٤\",\n  \"seller_name\": \"مجموعة الفجر للتجارة ذ.م.\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\n      \"product_name\": \"كابل USB-C\",\n      \"quantity\": \"١١\",\n      \"unit_price\": \"٢،٠٨١،٦٣\"\n    },\n    {\n      \"product_name\": \"مياط معدنية ٢٤ حبة\",\n      \"quantity\": \"١٢\",\n      \"unit_price\": \"٦،٣١٥،١٩\"\n    },\n    {\n      \"product_name\": \"لوحة مفاتيح ميكانيكية\",\n      \"quantity\": \"٧\",\n      \"unit_price\": \"٣،٦٠٢،٩٠\"\n    },\n    {\n      \"product_name\": \"مياط معدنية ٢٤ حبة\",\n      \"quantity\": \"٢٠\",\n      \"unit_price\": \"١٢،٦٤٨،٦٨\"\n    },\n    {\n      \"product_name\": \"جبر طابعة\",\n      \"quantity\": \"١٣\",\n      \"unit_price\": \"٧،٣٢٨،٦٢\"\n    },\n    {\n      \"product_name\": \"دفتر ملاحظات\",\n      \"quantity\": \"٨\",\n      \"unit_price\": \"١،٩٨١،١٢\"\n    },\n    {\n      \"product_name\": \"شاشة LED ٧٤ بوصة\",\n      \"quantity\": \"١١\",\n      \"unit_price\": \"٦،١٠٨،٨٥\"\n    }\n  ],\n  \"tax\": \"٤٠،٤٦٦،٩٩\",\n  \"total_amount\": \"٤٣،١٠٩،٠٠\"\n}\n```"
+  },
+  {
+    "id": "GENERIC_EN_03002994",
+    "lang": "en",
+    "tier": "photo",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 48.66,
+    "output_tokens": 335,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-14403",
+      "invoice_date": "11/12/2026",
+      "seller_name": "Apex Contracting Ltd.",
+      "buyer_name": "Summit Trading Ltd.",
+      "line_items": [
+        {
+          "product_name": "Coffee Beans 1kg",
+          "quantity": "6",
+          "unit_price": "776.06"
+        },
+        {
+          "product_name": "Web Hosting (1 yr)",
+          "quantity": "19",
+          "unit_price": "253.93"
+        },
+        {
+          "product_name": "Printer Toner",
+          "quantity": "6",
+          "unit_price": "402.96"
+        },
+        {
+          "product_name": "Cloud Storage 1TB",
+          "quantity": "13",
+          "unit_price": "451.39"
+        },
+        {
+          "product_name": "Coffee Beans 1kg",
+          "quantity": "5",
+          "unit_price": "770.80"
+        },
+        {
+          "product_name": "USB-C Cable",
+          "quantity": "4",
+          "unit_price": "409.86"
+        },
+        {
+          "product_name": "Paint Bucket 5L",
+          "quantity": "8",
+          "unit_price": "543.97"
+        },
+        {
+          "product_name": "Maintenance Contract",
+          "quantity": "6",
+          "unit_price": "36.40"
+        }
+      ],
+      "tax": "2,647.30 $",
+      "total_amount": "29,120.34 $"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-14403\",\n  \"invoice_date\": \"11/12/2026\",\n  \"seller_name\": \"Apex Contracting Ltd.\",\n  \"buyer_name\": \"Summit Trading Ltd.\",\n  \"line_items\": [\n    {\"product_name\": \"Coffee Beans 1kg\", \"quantity\": \"6\", \"unit_price\": \"776.06\"},\n    {\"product_name\": \"Web Hosting (1 yr)\", \"quantity\": \"19\", \"unit_price\": \"253.93\"},\n    {\"product_name\": \"Printer Toner\", \"quantity\": \"6\", \"unit_price\": \"402.96\"},\n    {\"product_name\": \"Cloud Storage 1TB\", \"quantity\": \"13\", \"unit_price\": \"451.39\"},\n    {\"product_name\": \"Coffee Beans 1kg\", \"quantity\": \"5\", \"unit_price\": \"770.80\"},\n    {\"product_name\": \"USB-C Cable\", \"quantity\": \"4\", \"unit_price\": \"409.86\"},\n    {\"product_name\": \"Paint Bucket 5L\", \"quantity\": \"8\", \"unit_price\": \"543.97\"},\n    {\"product_name\": \"Maintenance Contract\", \"quantity\": \"6\", \"unit_price\": \"36.40\"}\n  ],\n  \"tax\": \"2,647.30 $\",\n  \"total_amount\": \"29,120.34 $\"\n}\n```"
+  },
+  {
+    "id": "GENERIC_EN_03004304",
+    "lang": "en",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 18.72,
+    "output_tokens": 125,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-56228",
+      "invoice_date": "24/11/2026",
+      "seller_name": "Apex Contracting Ltd.",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "A4 Paper Ream",
+          "quantity": "9",
+          "unit_price": "30.46"
+        }
+      ],
+      "tax": "13.71",
+      "total_amount": "333.00 $"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-56228\",\n  \"invoice_date\": \"24/11/2026\",\n  \"seller_name\": \"Apex Contracting Ltd.\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\n      \"product_name\": \"A4 Paper Ream\",\n      \"quantity\": \"9\",\n      \"unit_price\": \"30.46\"\n    }\n  ],\n  \"tax\": \"13.71\",\n  \"total_amount\": \"333.00 $\"\n}\n```"
+  },
+  {
+    "id": "EG_03002810",
+    "lang": "ar",
+    "tier": "photo",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 55.89,
+    "output_tokens": 403,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-59491",
+      "invoice_date": "27/10/2025",
+      "seller_name": "مجموعة تكفور تجارة محدودة",
+      "buyer_name": "مؤسسة الإقان الصناعة لتروم",
+      "line_items": [
+        {
+          "product_name": "تخزين سمني ١ نيرا",
+          "quantity": "495.25",
+          "unit_price": "309.53"
+        },
+        {
+          "product_name": " تخزين سمني ٢ نيرا",
+          "quantity": "192.93",
+          "unit_price": "771.73"
+        },
+        {
+          "product_name": "كرسي مكتب",
+          "quantity": "-",
+          "unit_price": "52.57"
+        },
+        {
+          "product_name": "لوحة مقابض ميكانيكية",
+          "quantity": "-",
+          "unit_price": "429.86"
+        },
+        {
+          "product_name": "حبر طباعة",
+          "quantity": "-",
+          "unit_price": "447.71"
+        },
+        {
+          "product_name": "بواهي هند (١٠٠)",
+          "quantity": "484.47",
+          "unit_price": "569.97"
+        },
+        {
+          "product_name": "لوحة مقابض ميكانيكية",
+          "quantity": "-",
+          "unit_price": "431.32"
+        }
+      ],
+      "tax": "29,877.91 جم",
+      "total_amount": "34,060.82 جم"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-59491\",\n  \"invoice_date\": \"27/10/2025\",\n  \"seller_name\": \"مجموعة تكفور تجارة محدودة\",\n  \"buyer_name\": \"مؤسسة الإقان الصناعة لتروم\",\n  \"line_items\": [\n    {\n      \"product_name\": \"تخزين سمني ١ نيرا\",\n      \"quantity\": \"495.25\",\n      \"unit_price\": \"309.53\"\n    },\n    {\n      \"product_name\": \" تخزين سمني ٢ نيرا\",\n      \"quantity\": \"192.93\",\n      \"unit_price\": \"771.73\"\n    },\n    {\n      \"product_name\": \"كرسي مكتب\",\n      \"quantity\": \"-\",\n      \"unit_price\": \"52.57\"\n    },\n    {\n      \"product_name\": \"لوحة مقابض ميكانيكية\",\n      \"quantity\": \"-\",\n      \"unit_price\": \"429.86\"\n    },\n    {\n      \"product_name\": \"حبر طباعة\",\n      \"quantity\": \"-\",\n      \"unit_price\": \"447.71\"\n    },\n    {\n      \"product_name\": \"بواهي هند (١٠٠)\",\n      \"quantity\": \"484.47\",\n      \"unit_price\": \"569.97\"\n    },\n    {\n      \"product_name\": \"لوحة مقابض ميكانيكية\",\n      \"quantity\": \"-\",\n      \"unit_price\": \"431.32\"\n    }\n  ],\n  \"tax\": \"29,877.91 جم\",\n  \"total_amount\": \"34,060.82 جم\"\n}\n```"
+  },
+  {
+    "id": "GENERIC_EN_03000911",
+    "lang": "en",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 24.24,
+    "output_tokens": 130,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-13901",
+      "invoice_date": "11/3/2023",
+      "seller_name": "Summit Trading",
+      "buyer_name": "Zenith Contracting",
+      "line_items": [
+        {
+          "product_name": "Cloud Storage 1TB",
+          "quantity": "12",
+          "unit_price": "401.62"
+        }
+      ],
+      "tax": "963.89",
+      "total_amount": "5,811.47"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-13901\",\n  \"invoice_date\": \"11/3/2023\",\n  \"seller_name\": \"Summit Trading\",\n  \"buyer_name\": \"Zenith Contracting\",\n  \"line_items\": [\n    {\n      \"product_name\": \"Cloud Storage 1TB\",\n      \"quantity\": \"12\",\n      \"unit_price\": \"401.62\"\n    }\n  ],\n  \"tax\": \"963.89\",\n  \"total_amount\": \"5,811.47\"\n}\n```"
+  },
+  {
+    "id": "SA_03002912",
+    "lang": "ar",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 57.28,
+    "output_tokens": 413,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "20680-INV",
+      "invoice_date": "١٧/٩/٢٠٢٦",
+      "seller_name": "مجموعة السلام للخدمات نجرم",
+      "buyer_name": "مجموعة الأمل للخدمات نجرم",
+      "line_items": [
+        {
+          "product_name": "لوحة مفاتيح ميكانيكية",
+          "quantity": "١٨",
+          "unit_price": "٥٧٠,٠٢"
+        },
+        {
+          "product_name": "دفتر ملاحظات",
+          "quantity": "١٦",
+          "unit_price": "١٢٦,١٨"
+        },
+        {
+          "product_name": "فقرة للاستكشاف",
+          "quantity": "١٦",
+          "unit_price": "٥٧٩,٠٢"
+        },
+        {
+          "product_name": "فقرة للاستكشاف",
+          "quantity": "٧",
+          "unit_price": "٤٦٦,٩٠"
+        },
+        {
+          "product_name": "مياه معدنية حبة ٢٤ حبة",
+          "quantity": "٨",
+          "unit_price": "١١١,٠٩"
+        },
+        {
+          "product_name": "حامل إينتوب",
+          "quantity": "١٢",
+          "unit_price": "١٣٥,٤٨"
+        },
+        {
+          "product_name": "برامي جيند (١٠٠)",
+          "quantity": "٣",
+          "unit_price": "٤٥٦,٨٦"
+        }
+      ],
+      "tax": "١٢١٤,٢٠",
+      "total_amount": "١٨٦٨٨,٢٤"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"20680-INV\",\n  \"invoice_date\": \"١٧/٩/٢٠٢٦\",\n  \"seller_name\": \"مجموعة السلام للخدمات نجرم\",\n  \"buyer_name\": \"مجموعة الأمل للخدمات نجرم\",\n  \"line_items\": [\n    {\"product_name\": \"لوحة مفاتيح ميكانيكية\", \"quantity\": \"١٨\", \"unit_price\": \"٥٧٠,٠٢\"},\n    {\"product_name\": \"دفتر ملاحظات\", \"quantity\": \"١٦\", \"unit_price\": \"١٢٦,١٨\"},\n    {\"product_name\": \"فقرة للاستكشاف\", \"quantity\": \"١٦\", \"unit_price\": \"٥٧٩,٠٢\"},\n    {\"product_name\": \"فقرة للاستكشاف\", \"quantity\": \"٧\", \"unit_price\": \"٤٦٦,٩٠\"},\n    {\"product_name\": \"مياه معدنية حبة ٢٤ حبة\", \"quantity\": \"٨\", \"unit_price\": \"١١١,٠٩\"},\n    {\"product_name\": \"حامل إينتوب\", \"quantity\": \"١٢\", \"unit_price\": \"١٣٥,٤٨\"},\n    {\"product_name\": \"برامي جيند (١٠٠)\", \"quantity\": \"٣\", \"unit_price\": \"٤٥٦,٨٦\"}\n  ],\n  \"tax\": \"١٢١٤,٢٠\",\n  \"total_amount\": \"١٨٦٨٨,٢٤\"\n}\n```"
+  },
+  {
+    "id": "SA_03000468",
+    "lang": "ar",
+    "tier": "heavy",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 44.39,
+    "output_tokens": 312,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "17845.INV",
+      "invoice_date": "٢٨/٥/٢٠٢٦",
+      "seller_name": "مجموعة سلم للصناعة للتجارة المحدودة",
+      "buyer_name": "مجمعه النخبة العالمية",
+      "line_items": [
+        {
+          "product_name": "حليب قهوة ١ كجم",
+          "quantity": "٥",
+          "unit_price": "١٧٨,٥٢"
+        },
+        {
+          "product_name": "خدمة استشارة",
+          "quantity": "١٤",
+          "unit_price": "١٤,٠٦"
+        },
+        {
+          "product_name": "حليب قهوة ١ كجم",
+          "quantity": "٥",
+          "unit_price": "٥٢٨,٣١"
+        },
+        {
+          "product_name": "حامل لانبوب",
+          "quantity": "١٢",
+          "unit_price": "٦٩٩,٠٧"
+        },
+        {
+          "product_name": "حبر طابعة",
+          "quantity": "٧",
+          "unit_price": "٦٧,١٤"
+        }
+      ],
+      "tax": "٩٠,٥٠",
+      "total_amount": "١٣,٤٣٦,٣١"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"17845.INV\",\n  \"invoice_date\": \"٢٨/٥/٢٠٢٦\",\n  \"seller_name\": \"مجموعة سلم للصناعة للتجارة المحدودة\",\n  \"buyer_name\": \"مجمعه النخبة العالمية\",\n  \"line_items\": [\n    {\"product_name\": \"حليب قهوة ١ كجم\", \"quantity\": \"٥\", \"unit_price\": \"١٧٨,٥٢\"},\n    {\"product_name\": \"خدمة استشارة\", \"quantity\": \"١٤\", \"unit_price\": \"١٤,٠٦\"},\n    {\"product_name\": \"حليب قهوة ١ كجم\", \"quantity\": \"٥\", \"unit_price\": \"٥٢٨,٣١\"},\n    {\"product_name\": \"حامل لانبوب\", \"quantity\": \"١٢\", \"unit_price\": \"٦٩٩,٠٧\"},\n    {\"product_name\": \"حبر طابعة\", \"quantity\": \"٧\", \"unit_price\": \"٦٧,١٤\"}\n  ],\n  \"tax\": \"٩٠,٥٠\",\n  \"total_amount\": \"١٣,٤٣٦,٣١\"\n}\n```"
+  },
+  {
+    "id": "SA_03001323",
+    "lang": "ar",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 27.79,
+    "output_tokens": 162,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "95322-INV",
+      "invoice_date": "٢٦/١/٢٠٢٤",
+      "seller_name": "مؤسسة الخبر العالمية د.م.",
+      "buyer_name": "مؤسسة الأمل للخدمات للتجارة المحدودة",
+      "line_items": [
+        {
+          "product_name": "شاشة LED ٢٤ بوصة",
+          "quantity": "٧",
+          "unit_price": "٩١,٨٩"
+        }
+      ],
+      "tax": "١٣,٦٩",
+      "total_amount": "٧٦٦,٤٢"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"95322-INV\",\n  \"invoice_date\": \"٢٦/١/٢٠٢٤\",\n  \"seller_name\": \"مؤسسة الخبر العالمية د.م.\",\n  \"buyer_name\": \"مؤسسة الأمل للخدمات للتجارة المحدودة\",\n  \"line_items\": [\n    {\n      \"product_name\": \"شاشة LED ٢٤ بوصة\",\n      \"quantity\": \"٧\",\n      \"unit_price\": \"٩١,٨٩\"\n    }\n  ],\n  \"tax\": \"١٣,٦٩\",\n  \"total_amount\": \"٧٦٦,٤٢\"\n}\n```"
+  },
+  {
+    "id": "GENERIC_EN_03003148",
+    "lang": "en",
+    "tier": "clean",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 25.73,
+    "output_tokens": 186,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-27127",
+      "invoice_date": "4/2/2026",
+      "seller_name": "Riyadh Contracting LLC",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "Coffee Beans 1kg",
+          "quantity": "9",
+          "unit_price": "1,486.98"
+        },
+        {
+          "product_name": "Paint Bucket 5L",
+          "quantity": "1",
+          "unit_price": "47.99"
+        },
+        {
+          "product_name": "Cloud Storage 1TB",
+          "quantity": "20",
+          "unit_price": "4,574.60"
+        }
+      ],
+      "tax": "610.96",
+      "total_amount": "6,720.53 $"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-27127\",\n  \"invoice_date\": \"4/2/2026\",\n  \"seller_name\": \"Riyadh Contracting LLC\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\"product_name\": \"Coffee Beans 1kg\", \"quantity\": \"9\", \"unit_price\": \"1,486.98\"},\n    {\"product_name\": \"Paint Bucket 5L\", \"quantity\": \"1\", \"unit_price\": \"47.99\"},\n    {\"product_name\": \"Cloud Storage 1TB\", \"quantity\": \"20\", \"unit_price\": \"4,574.60\"}\n  ],\n  \"tax\": \"610.96\",\n  \"total_amount\": \"6,720.53 $\"\n}\n```"
+  },
+  {
+    "id": "IR_STYLE_03000682",
+    "lang": "ar",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 27.36,
+    "output_tokens": 179,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV۷۸۰۲۷۸",
+      "invoice_date": "۱۹/۷/۲۰۲۶",
+      "seller_name": "شركة الواحة للتقنية المحدودة",
+      "buyer_name": "مؤسسة اتقان للصناعة ذرهم",
+      "line_items": [
+        {
+          "product_name": "مياه معذنية حبة ٢٤",
+          "quantity": "١٨",
+          "unit_price": "٦٠٢,٣٣"
+        }
+      ],
+      "tax": "٧٩,٠١",
+      "total_amount": "۱۱,۸۵۶,۹۵"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV۷۸۰۲۷۸\",\n  \"invoice_date\": \"۱۹/۷/۲۰۲۶\",\n  \"seller_name\": \"شركة الواحة للتقنية المحدودة\",\n  \"buyer_name\": \"مؤسسة اتقان للصناعة ذرهم\",\n  \"line_items\": [\n    {\n      \"product_name\": \"مياه معذنية حبة ٢٤\",\n      \"quantity\": \"١٨\",\n      \"unit_price\": \"٦٠٢,٣٣\"\n    }\n  ],\n  \"tax\": \"٧٩,٠١\",\n  \"total_amount\": \"۱۱,۸۵۶,۹۵\"\n}\n```"
+  },
+  {
+    "id": "SA_03002521",
+    "lang": "ar",
+    "tier": "heavy",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 44.98,
+    "output_tokens": 306,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-48403",
+      "invoice_date": "2/2/2024",
+      "seller_name": "شركة الأمل التجارية",
+      "buyer_name": "شركة الأمل للمقاولات المحدودة",
+      "line_items": [
+        {
+          "product_name": "حليب قهوة ١ كجم",
+          "quantity": "1",
+          "unit_price": "317.82"
+        },
+        {
+          "product_name": "مياه معدنية ٢٤ حبة",
+          "quantity": "18",
+          "unit_price": "238.67"
+        },
+        {
+          "product_name": "شاشة LED ٢٤ بوصة",
+          "quantity": "19",
+          "unit_price": "680.37"
+        },
+        {
+          "product_name": "مياه معدنية ٢٤ حبة",
+          "quantity": "7",
+          "unit_price": "589.63"
+        },
+        {
+          "product_name": "حبر طباعة",
+          "quantity": "16",
+          "unit_price": "186.46"
+        }
+      ],
+      "tax": "127.13",
+      "total_amount": "29,334.00"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-48403\",\n  \"invoice_date\": \"2/2/2024\",\n  \"seller_name\": \"شركة الأمل التجارية\",\n  \"buyer_name\": \"شركة الأمل للمقاولات المحدودة\",\n  \"line_items\": [\n    {\n      \"product_name\": \"حليب قهوة ١ كجم\",\n      \"quantity\": \"1\",\n      \"unit_price\": \"317.82\"\n    },\n    {\n      \"product_name\": \"مياه معدنية ٢٤ حبة\",\n      \"quantity\": \"18\",\n      \"unit_price\": \"238.67\"\n    },\n    {\n      \"product_name\": \"شاشة LED ٢٤ بوصة\",\n      \"quantity\": \"19\",\n      \"unit_price\": \"680.37\"\n    },\n    {\n      \"product_name\": \"مياه معدنية ٢٤ حبة\",\n      \"quantity\": \"7\",\n      \"unit_price\": \"589.63\"\n    },\n    {\n      \"product_name\": \"حبر طباعة\",\n      \"quantity\": \"16\",\n      \"unit_price\": \"186.46\"\n    }\n  ],\n  \"tax\": \"127.13\",\n  \"total_amount\": \"29,334.00\"\n}\n```"
+  },
+  {
+    "id": "IR_STYLE_03001919",
+    "lang": "ar",
+    "tier": "heavy",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 60.77,
+    "output_tokens": 441,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-56413",
+      "invoice_date": "١١/٧/٢٠٢٤",
+      "seller_name": "مجموعة الرياض للتجارة",
+      "buyer_name": "مجمعه الرياض للبقالات",
+      "line_items": [
+        {
+          "product_name": "تخزين سحابي ١ ثيرا",
+          "quantity": "٧٦٢,١٥",
+          "unit_price": "٧٦٢,١٥"
+        },
+        {
+          "product_name": "حبر طباعة",
+          "quantity": "٦٣,٨٨",
+          "unit_price": "٦٣,٨٢"
+        },
+        {
+          "product_name": "حبر طباعة",
+          "quantity": "- ",
+          "unit_price": "٣٩,١٣"
+        },
+        {
+          "product_name": "دلو دهن ٥ لتر",
+          "quantity": "٧٠,٠٣",
+          "unit_price": "٧٠,٠٣"
+        },
+        {
+          "product_name": "حبر طباعة",
+          "quantity": "- ",
+          "unit_price": "١١,٦٠"
+        },
+        {
+          "product_name": "USB-C كابل",
+          "quantity": "١,١٦",
+          "unit_price": "٦٩٥,٤١"
+        },
+        {
+          "product_name": "مياه معدنية حية ٢٤ حبة",
+          "quantity": "- ",
+          "unit_price": "٨٢,٧٣"
+        },
+        {
+          "product_name": "شانة ٢٤ بوصة LED",
+          "quantity": "- ",
+          "unit_price": "١٢٠,١٧"
+        }
+      ],
+      "tax": "٣٥٤,٧١",
+      "total_amount": "٢٣,٧٩٨,٤٥"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-56413\",\n  \"invoice_date\": \"١١/٧/٢٠٢٤\",\n  \"seller_name\": \"مجموعة الرياض للتجارة\",\n  \"buyer_name\": \"مجمعه الرياض للبقالات\",\n  \"line_items\": [\n    {\"product_name\": \"تخزين سحابي ١ ثيرا\", \"quantity\": \"٧٦٢,١٥\", \"unit_price\": \"٧٦٢,١٥\"},\n    {\"product_name\": \"حبر طباعة\", \"quantity\": \"٦٣,٨٨\", \"unit_price\": \"٦٣,٨٢\"},\n    {\"product_name\": \"حبر طباعة\", \"quantity\": \"- \", \"unit_price\": \"٣٩,١٣\"},\n    {\"product_name\": \"دلو دهن ٥ لتر\", \"quantity\": \"٧٠,٠٣\", \"unit_price\": \"٧٠,٠٣\"},\n    {\"product_name\": \"حبر طباعة\", \"quantity\": \"- \", \"unit_price\": \"١١,٦٠\"},\n    {\"product_name\": \"USB-C كابل\", \"quantity\": \"١,١٦\", \"unit_price\": \"٦٩٥,٤١\"},\n    {\"product_name\": \"مياه معدنية حية ٢٤ حبة\", \"quantity\": \"- \", \"unit_price\": \"٨٢,٧٣\"},\n    {\"product_name\": \"شانة ٢٤ بوصة LED\", \"quantity\": \"- \", \"unit_price\": \"١٢٠,١٧\"}\n  ],\n  \"tax\": \"٣٥٤,٧١\",\n  \"total_amount\": \"٢٣,٧٩٨,٤٥\"\n}\n```"
+  },
+  {
+    "id": "EG_03003835",
+    "lang": "ar",
+    "tier": "light",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 24.92,
+    "output_tokens": 175,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV-47195",
+      "invoice_date": "3/8/2024",
+      "seller_name": "مؤسسة الواحة التجارية ذ.م.م",
+      "buyer_name": null,
+      "line_items": [
+        {
+          "product_name": "رزمة ورق A4",
+          "quantity": "11",
+          "unit_price": "4,922.26"
+        },
+        {
+          "product_name": "محول HDMI",
+          "quantity": "15",
+          "unit_price": "10,341.45"
+        }
+      ],
+      "tax": "2,136.92",
+      "total_amount": "17,456.56"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV-47195\",\n  \"invoice_date\": \"3/8/2024\",\n  \"seller_name\": \"مؤسسة الواحة التجارية ذ.م.م\",\n  \"buyer_name\": null,\n  \"line_items\": [\n    {\n      \"product_name\": \"رزمة ورق A4\",\n      \"quantity\": \"11\",\n      \"unit_price\": \"4,922.26\"\n    },\n    {\n      \"product_name\": \"محول HDMI\",\n      \"quantity\": \"15\",\n      \"unit_price\": \"10,341.45\"\n    }\n  ],\n  \"tax\": \"2,136.92\",\n  \"total_amount\": \"17,456.56\"\n}\n```"
+  },
+  {
+    "id": "AE_03000526",
+    "lang": "ar",
+    "tier": "heavy",
+    "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "inference_time_sec": 26.94,
+    "output_tokens": 173,
+    "valid_json": true,
+    "output": {
+      "invoice_number": "INV:85474",
+      "invoice_date": "9/6/2024",
+      "seller_name": "مؤسسة السلام للتجارة",
+      "buyer_name": "المطرفي",
+      "line_items": [
+        {
+          "product_name": "استنسقة موقع (سدة)",
+          "quantity": "10",
+          "unit_price": "171.21"
+        },
+        {
+          "product_name": "غارة لاسلكية",
+          "quantity": "17",
+          "unit_price": "140.04"
+        }
+      ],
+      "tax": "3,23.68",
+      "total_amount": "3,957.56"
+    },
+    "raw_text": "```json\n{\n  \"invoice_number\": \"INV:85474\",\n  \"invoice_date\": \"9/6/2024\",\n  \"seller_name\": \"مؤسسة السلام للتجارة\",\n  \"buyer_name\": \"المطرفي\",\n  \"line_items\": [\n    {\n      \"product_name\": \"استنسقة موقع (سدة)\",\n      \"quantity\": \"10\",\n      \"unit_price\": \"171.21\"\n    },\n    {\n      \"product_name\": \"غارة لاسلكية\",\n      \"quantity\": \"17\",\n      \"unit_price\": \"140.04\"\n    }\n  ],\n  \"tax\": \"3,23.68\",\n  \"total_amount\": \"3,957.56\"\n}\n```"
+  }
+]

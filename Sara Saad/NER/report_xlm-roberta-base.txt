@@ -1,0 +1,18 @@
+                precision    recall  f1-score   support
+
+    BUYER_NAME     0.9957    1.0000    0.9978       696
+  INVOICE_DATE     1.0000    1.0000    1.0000       699
+INVOICE_NUMBER     1.0000    1.0000    1.0000       699
+  PRODUCT_NAME     1.0000    1.0000    1.0000      3243
+      QUANTITY     1.0000    1.0000    1.0000      3243
+   SELLER_NAME     1.0000    0.9957    0.9979       702
+           TAX     1.0000    1.0000    1.0000       699
+  TOTAL_AMOUNT     1.0000    0.9986    0.9993       699
+    UNIT_PRICE     1.0000    1.0000    1.0000      3243
+
+     micro avg     0.9998    0.9997    0.9997     13923
+     macro avg     0.9995    0.9994    0.9994     13923
+  weighted avg     0.9998    0.9997    0.9997     13923
+
+train_minutes=5.8
+sec_per_invoice=0.0191
